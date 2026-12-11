@@ -1,0 +1,1418 @@
+{
+"fetched": "2026-12-11T06:50:00+01:00",
+"source": "filmweb.pl",
+"channels": [
+[
+"cps1",
+"Canal+ Sport",
+"Canal+"
+],
+[
+"cps2",
+"Canal+ Sport 2",
+"Canal+"
+],
+[
+"cps3",
+"Canal+ Sport 3",
+"Canal+"
+],
+[
+"cps4",
+"Canal+ Sport 4",
+"Canal+"
+],
+[
+"cps5",
+"Canal+ Sport 5",
+"Canal+"
+],
+[
+"cpp",
+"Canal+ Premium",
+"Canal+"
+],
+[
+"cp1",
+"Canal+ 1",
+"Canal+"
+],
+[
+"cp4k",
+"Canal+ 4K Ultra HD",
+"Canal+"
+],
+[
+"cp360",
+"Canal+ 360",
+"Canal+"
+],
+[
+"cpe1",
+"Canal+ Extra 1",
+"Canal+"
+],
+[
+"cpe2",
+"Canal+ Extra 2",
+"Canal+"
+],
+[
+"cpe3",
+"Canal+ Extra 3",
+"Canal+"
+],
+[
+"cpe4",
+"Canal+ Extra 4",
+"Canal+"
+],
+[
+"cpe5",
+"Canal+ Extra 5",
+"Canal+"
+],
+[
+"cpe6",
+"Canal+ Extra 6",
+"Canal+"
+],
+[
+"cpe7",
+"Canal+ Extra 7",
+"Canal+"
+],
+[
+"ps1",
+"Polsat Sport 1",
+"Polsat Sport"
+],
+[
+"ps2",
+"Polsat Sport 2",
+"Polsat Sport"
+],
+[
+"pse1",
+"Polsat Sport Extra 1",
+"Polsat Sport"
+],
+[
+"pse2",
+"Polsat Sport Extra 2",
+"Polsat Sport"
+],
+[
+"pse3",
+"Polsat Sport Extra 3",
+"Polsat Sport"
+],
+[
+"pse4",
+"Polsat Sport Extra 4",
+"Polsat Sport"
+],
+[
+"psp1",
+"Polsat Sport Premium 1",
+"Polsat Sport"
+],
+[
+"psp2",
+"Polsat Sport Premium 2",
+"Polsat Sport"
+],
+[
+"tvps",
+"TVP Sport",
+"TVP"
+],
+[
+"e1",
+"Eleven Sports 1",
+"Eleven Sports"
+],
+[
+"e2",
+"Eleven Sports 2",
+"Eleven Sports"
+],
+[
+"e3",
+"Eleven Sports 3",
+"Eleven Sports"
+],
+[
+"e4",
+"Eleven Sports 4",
+"Eleven Sports"
+],
+[
+"es1",
+"Eurosport 1",
+"Eurosport"
+],
+[
+"es2",
+"Eurosport 2",
+"Eurosport"
+],
+[
+"es3",
+"Eurosport 3",
+"Eurosport"
+],
+[
+"es4",
+"Eurosport 4",
+"Eurosport"
+],
+[
+"skl",
+"Sportklub",
+"Sportklub"
+]
+],
+"days": {
+"2026-12-10": {
+"cps1": [
+"06:00|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Legia Warszawa",
+"09:00|Piłka nożna: Liga hiszpańska - mecz: Rayo Vallecano - Athletic Club",
+"11:20|Piłka nożna: PKO BP Ekstraklasa - mecz: Piast Gliwice - Jagiellonia Białystok",
+"15:40|Piłka nożna: Liga hiszpańska - mecz: Rayo Vallecano - Athletic Club",
+"02:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Pogoń Szczecin - Górnik Zabrze"
+],
+"cps3": [
+"06:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Radomiak Radom - Raków Częstochowa",
+"09:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Pogoń Szczecin - Górnik Zabrze",
+"12:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Piast Gliwice - Jagiellonia Białystok",
+"20:30|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Legia Warszawa",
+"03:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Piast Gliwice - Jagiellonia Białystok"
+],
+"cps4": [
+"06:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Piast Gliwice - Jagiellonia Białystok",
+"11:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Wieczysta Kraków - Korona Kielce",
+"13:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Radomiak Radom - Raków Częstochowa",
+"16:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Pogoń Szczecin - Górnik Zabrze",
+"18:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Piast Gliwice - Jagiellonia Białystok",
+"01:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Śląsk Wrocław",
+"03:30|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Legia Warszawa"
+],
+"cpe1": [
+"06:00|Piłka nożna: Liga Mistrzów UEFA - mecz: Real Betis Balompie - Como 1907",
+"08:25|Piłka nożna: Liga Mistrzów UEFA - mecz: Liverpool FC - FC Porto",
+"10:50|Piłka nożna: Liga Mistrzów UEFA - mecz: PSV Eindhoven - Atletico Madryt",
+"13:15|Piłka nożna: Liga Mistrzów UEFA - mecz: Borussia Dortmund - Inter Mediolan",
+"15:35|Piłka nożna: Liga Mistrzów UEFA - mecz: AS Roma - Sporting CP"
+],
+"cpe2": [
+"07:40|Piłka nożna: Liga Mistrzów UEFA - mecz: LASK Linz - Fenerbahce SK",
+"10:00|Piłka nożna: Liga Mistrzów UEFA - mecz: RC Lens - FK Bodo/Glimt",
+"12:20|Piłka nożna: Liga Mistrzów UEFA - mecz: Borussia Dortmund - Inter Mediolan",
+"14:40|Piłka nożna: Liga Mistrzów UEFA - mecz: VfB Stuttgart - Lille OSC",
+"18:40|Piłka nożna: Liga Mistrzów UEFA - mecz: FC Bayern Monachium - SK Slavia Praga",
+"21:00|Piłka nożna: Liga Mistrzów UEFA - mecz: FC Barcelona - Manchester City FC",
+"00:45|Piłka nożna: Liga Mistrzów UEFA - mecz: Manchester United FC - RB Lipsk",
+"03:10|Piłka nożna: Liga Mistrzów UEFA - mecz: SSC Napoli - Club Brugge KV"
+],
+"ps1": [
+"06:00|Siatkówka mężczyzn: Liga Mistrzów - mecz: Aluron CMC Warta Zawiercie - Guaguas Las Palmas",
+"08:30|Siatkówka mężczyzn: Liga Mistrzów - mecz: Bogdanka LUK Lublin - Mladost Zagrzeb",
+"13:15|Siatkówka kobiet: Klubowe mistrzostwa świata - mecz: Al-Ahly SC - Zhetysu VC",
+"18:35|Piłka nożna: Liga Europy UEFA - mecz: Jagiellonia Białystok - Crystal Palace FC",
+"20:50|Piłka nożna: Liga Europy UEFA - mecz: Lech Poznań - Ferencvárosi TC",
+"23:00|Siatkówka mężczyzn: Liga Mistrzów - mecz: PGE Projekt Warszawa - VC Greenyard Maaseik",
+"00:20|Siatkówka kobiet: Klubowe mistrzostwa świata - mecz: Osasco Sao Cristovao Saude - NEC Red Rockets Kawasaki",
+"03:00|Siatkówka mężczyzn: Liga Mistrzów - mecz: PGE Projekt Warszawa - VC Greenyard Maaseik"
+],
+"tvps": [
+"09:30|Piłka ręczna kobiet: Mistrzostwa Europy 2026 - mecz: Polska - Wyspy Owcze",
+"12:10|Piłka nożna: STS Puchar Polski - mecz 1/8 finału: Górnik Zabrze - Avia Świdnik",
+"15:50|Piłka nożna: Liga Mistrzów UEFA - mecz: Arsenal FC - Real Madryt CF",
+"17:55|Piłka nożna: Betclic 2. Liga - mecz: Zawisza Bydgoszcz - GKS Tychy",
+"23:30|Piłka ręczna kobiet: Mistrzostwa Europy 2026 - mecz: Polska - Wyspy Owcze"
+],
+"ps2": [
+"06:00|Siatkówka kobiet: Klubowe mistrzostwa świata - mecz: Associacao Volei Bauru - Zhetysu VC",
+"08:30|Siatkówka kobiet: Klubowe mistrzostwa świata - mecz: Osasco Sao Cristovao Saude - Eczacibasi Peron Stambuł",
+"11:00|Siatkówka mężczyzn: Puchar Challenge - mecz 1/16 finału: Helios Grizzlys Giesen - Ślepsk Malow Suwałki",
+"18:35|Piłka ręczna mężczyzn: Liga Mistrzów - mecz: ORLEN Wisła Płock - Füchse Berlin",
+"20:35|Piłka ręczna mężczyzn: Liga Mistrzów - mecz: Industria Kielce - Sporting CP"
+],
+"pse1": [
+"07:00|Piłka nożna: Liga czeska - mecz: FK Pardubice - SK Slavia Praga",
+"09:00|Piłka nożna: Puchar Holandii - mecz 1/16 finału: AFC Ajax Amsterdam - FC Den Bosch",
+"11:00|Piłka nożna: Liga saudyjska - mecz: Al-Nassr FC - Al-Qadsiah FC",
+"13:00|Piłka nożna: Liga holenderska - mecz: Willem II Tilburg - Feyenoord Rotterdam",
+"18:35|Piłka nożna: Liga Europy UEFA - mecz: Hapoel Beer Sheva FC - Juventus FC",
+"20:50|Piłka nożna: Liga Europy UEFA - mecz: SL Benfica - OFI Kreta FC",
+"23:00|Piłka nożna: Liga czeska - mecz: FK Pardubice - SK Slavia Praga"
+],
+"pse2": [
+"07:00|Siatkówka mężczyzn: TAURON Liga - mecz: GKS Katowice - Energa Trefl Gdańsk",
+"09:00|Siatkówka mężczyzn: TAURON Liga - mecz: ZAKSA Kędzierzyn-Koźle - PGE Projekt Warszawa",
+"11:00|Siatkówka kobiet: TAURON Liga Kobiet - mecz: NETLAND MKS Kalisz - BKS ZGO Bielsko-Biała",
+"13:00|Siatkówka mężczyzn: TAURON Liga - mecz: Asseco Resovia Rzeszów - Stilon Gorzów",
+"15:00|Siatkówka mężczyzn: TAURON Liga - mecz: Bogdanka LUK Lublin - Podziemia Kredowe ChKS Chełm",
+"17:00|Siatkówka mężczyzn: TAURON Liga - mecz: ZAKSA Kędzierzyn-Koźle - PGE Projekt Warszawa",
+"18:35|Piłka nożna: Liga Europy UEFA - mecz: Olympique Marsylia - Celta Vigo",
+"20:50|Piłka nożna: Liga Europy UEFA - mecz: FC Salzburg - AC Sparta Praga",
+"23:00|Siatkówka kobiet: TAURON Liga Kobiet - mecz: PGE Budowlani Łódź - LOTTO Chemik Police",
+"01:00|Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz grupy B: Polska - Bułgaria"
+],
+"pse4": [
+"07:00|Koszykówka mężczyzn: PGE Basket Liga - mecz: Górnik Zamek Książ Wałbrzych - Arriva LOTTO Twarde Pierniki Toruń",
+"09:00|Koszykówka mężczyzn: PGE Basket Liga - mecz: Energa Trefl Sopot - Zastal Zielona Góra",
+"11:00|Koszykówka mężczyzn: PGE Basket Liga - mecz: King Szczecin - Tasomix Rosiek Stal Ostrów Wielkopolski",
+"13:00|Koszykówka mężczyzn: PGE Basket Liga - mecz: Energa Czarni Słupsk - Euvic GTK Gliwice",
+"15:00|Koszykówka mężczyzn: PGE Basket Liga - mecz: Legia Warszawa - Enea Łaciate Astoria Bydgoszcz",
+"17:00|Koszykówka mężczyzn: EuroCup - mecz: WKS Śląsk Wrocław - Dolomiti Energia Trentino",
+"18:35|Piłka nożna: Liga Europy UEFA - mecz: AZ Alkmaar - SK Sturm Graz",
+"20:50|Piłka nożna: Liga Europy UEFA - mecz: Bayer 04 Leverkusen - Beşiktaş JK",
+"23:00|Koszykówka mężczyzn: PGE Basket Liga - mecz: Legia Warszawa - Euvic GTK Gliwice",
+"01:00|Piłka nożna: Liga Konferencji UEFA - mecz 1/16 finału: ACF Fiorentina - Raków Częstochowa"
+],
+"psp1": [
+"07:00|Piłka nożna: Liga Europy UEFA - mecz: PFK Lewski Sofia - Jagiellonia Białystok",
+"08:30|Piłka nożna: Liga Europy UEFA - mecz: SL Benfica - Lech Poznań",
+"10:00|Piłka nożna: Liga Europy UEFA - mecz: Olympiakos SFP - AC Milan",
+"11:30|Piłka nożna: Liga Europy UEFA - mecz: Juventus FC - Omonia FC",
+"13:00|Piłka nożna: Liga Europy UEFA - mecz: Royale Union Saint-Gilloise - Lech Poznań",
+"14:30|Piłka nożna: Liga Europy UEFA - mecz: Sunderland AFC - Jagiellonia Białystok",
+"18:35|Piłka nożna: Liga Europy UEFA - mecz: Jagiellonia Białystok - Crystal Palace FC",
+"20:50|Piłka nożna: Liga Europy UEFA - mecz: Lech Poznań - Ferencvárosi TC",
+"01:00|Piłka nożna: Liga Europy UEFA - mecz: AC Milan - Sunderland AFC",
+"03:00|Piłka nożna: Liga Europy UEFA - mecz: Hapoel Beer Sheva FC - Juventus FC",
+"05:00|Piłka nożna: Liga Europy UEFA - mecz: SL Benfica - OFI Kreta FC"
+],
+"psp2": [
+"16:20|Piłka nożna: Liga Konferencji UEFA - mecz: Kairat Ałmaty - CS Universitatea Craiova",
+"18:35|Piłka nożna: Liga Europy UEFA - mecz: Stade Rennais FC - GNK Dinamo Zagrzeb",
+"20:50|Piłka nożna: Liga Europy UEFA - mecz: AC Milan - Sunderland AFC"
+],
+"pse3": [
+"18:35|Piłka nożna: Liga Europy UEFA - mecz: RSC Anderlecht - TSG 1899 Hoffenheim",
+"20:50|Piłka nożna: Liga Europy UEFA - mecz: AFC Bournemouth - FC Viktoria Pilzno",
+"00:00|Piłka nożna: Liga Konferencji UEFA - mecz: Szachtar Donieck - Legia Warszawa"
+],
+"e1": [
+"07:00|Piłka nożna: Liga niemiecka - mecz: FC Bayern Monachium - SC Paderborn 07",
+"09:00|Piłka nożna: Liga włoska - mecz: AC Milan - Parma Calcio 1913",
+"12:00|Piłka nożna: Liga portugalska - mecz: CD Santa Clara - FC Porto",
+"16:00|Piłka nożna: Liga włoska - mecz: Bologna FC - AS Roma",
+"02:00|Piłka nożna: Liga włoska - mecz: AS Roma - AC Monza"
+],
+"e2": [
+"06:00|Piłka nożna: Liga niemiecka - mecz: FC Schalke 04 - Borussia Dortmund",
+"10:00|Piłka nożna: Liga francuska - mecz: Olympique Marsylia - OGC Nice",
+"12:00|Piłka nożna: Liga niemiecka - mecz: FC Bayern Monachium - SC Paderborn 07",
+"14:00|Piłka nożna: Liga włoska - mecz: Juventus FC - Udinese Calcio",
+"16:00|Piłka nożna: Liga niemiecka - mecz: RB Lipsk - 1. FSV Mainz 05",
+"20:00|Piłka nożna: Liga włoska - mecz: Frosinone Calcio - Inter Mediolan",
+"00:00|Piłka nożna: Liga francuska - mecz: Toulouse FC - Paris Saint-Germain",
+"04:00|Piłka nożna: Liga włoska - mecz: Bologna FC - AS Roma"
+],
+"es1": [],
+"es3": [
+"17:20|Piłka ręczna kobiet: Mistrzostwa Europy 2026 - mecz: Dania - Rumunia",
+"19:50|Piłka ręczna kobiet: Mistrzostwa Europy 2026 - mecz: Czarnogóra - Norwegia"
+],
+"es2": [],
+"es4": [],
+"skl": [
+"16:20|Koszykówka mężczyzn: Liga hiszpańska - mecz: Barca - Leyma Coruna",
+"21:00|Koszykówka mężczyzn: Liga hiszpańska - mecz: UCAM Murcia - Unicaja Malaga",
+"22:45|Koszykówka mężczyzn: Liga hiszpańska - mecz: Real Madryt - Unicaja Malaga"
+]
+},
+"2026-12-11": {
+"cps1": [
+"09:00|Piłka nożna: Liga hiszpańska - mecz: Villarreal CF - Real Sociedad",
+"11:20|Piłka nożna: PKO BP Ekstraklasa - mecz: KGHM Zagłębie Lubin - Wisła Kraków",
+"15:40|Piłka nożna: Liga hiszpańska - mecz: Athletic Club - Real Madryt CF"
+],
+"cps3": [
+"11:40|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Śląsk Wrocław",
+"17:55|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Raków Częstochowa",
+"20:25|Piłka nożna: PKO BP Ekstraklasa - mecz: Legia Warszawa - Pogoń Szczecin",
+"23:45|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Raków Częstochowa",
+"02:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Legia Warszawa - Pogoń Szczecin"
+],
+"cps4": [
+"06:25|Piłka nożna: PKO BP Ekstraklasa - mecz: Wieczysta Kraków - Korona Kielce",
+"09:00|Piłka nożna: PKO BP Ekstraklasa - mecz: KGHM Zagłębie Lubin - Wisła Kraków",
+"13:45|Piłka nożna: PKO BP Ekstraklasa - mecz: Pogoń Szczecin - Górnik Zabrze",
+"16:15|Piłka nożna: PKO BP Ekstraklasa - mecz: Radomiak Radom - Raków Częstochowa",
+"20:25|Piłka nożna: PKO BP Ekstraklasa - mecz: Legia Warszawa - Pogoń Szczecin",
+"23:20|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Raków Częstochowa",
+"03:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Raków Częstochowa"
+],
+"cpe1": [
+"06:00|Piłka nożna: Liga Mistrzów UEFA - mecz: VfB Stuttgart - Lille OSC",
+"08:25|Piłka nożna: Liga Mistrzów UEFA - mecz: AEK Ateny - Galatasaray SK",
+"10:50|Piłka nożna: Liga Mistrzów UEFA - mecz: Manchester United FC - RB Lipsk",
+"13:15|Piłka nożna: Liga Mistrzów UEFA - mecz: Borussia Dortmund - Inter Mediolan",
+"16:10|Piłka nożna: Liga Mistrzów UEFA - mecz: Liverpool FC - FC Porto",
+"21:00|Piłka nożna: Liga Mistrzów UEFA - mecz: Arsenal FC - Real Madryt CF",
+"03:20|Piłka nożna: Liga Mistrzów UEFA - mecz: PSV Eindhoven - Atletico Madryt"
+],
+"cpe2": [
+"07:05|Piłka nożna: Liga Mistrzów UEFA - mecz: Borussia Dortmund - Inter Mediolan",
+"09:25|Piłka nożna: Liga Mistrzów UEFA - mecz: SK Slovan Bratysława - Szachtar Donieck",
+"12:25|Piłka nożna: Liga Mistrzów UEFA - mecz: AS Roma - Sporting CP",
+"14:45|Piłka nożna: Liga Mistrzów UEFA - mecz: Aston Villa FC - Paris Saint-Germain",
+"17:05|Piłka nożna: Liga Mistrzów UEFA - mecz: VfB Stuttgart - Lille OSC",
+"19:30|Piłka nożna: Liga Mistrzów UEFA - mecz: Liverpool FC - FC Porto",
+"21:50|Piłka nożna: Liga Mistrzów UEFA - mecz: SSC Napoli - Club Brugge KV",
+"01:45|Piłka nożna: Liga Mistrzów UEFA - mecz: AEK Ateny - Galatasaray SK"
+],
+"ps1": [
+"06:00|Siatkówka mężczyzn: Liga Mistrzów - mecz: Bogdanka LUK Lublin - Mladost Zagrzeb",
+"08:30|Siatkówka mężczyzn: Liga Mistrzów - mecz: PGE Projekt Warszawa - VC Greenyard Maaseik",
+"22:00|Siatkówka mężczyzn: Liga Mistrzów - mecz: Aluron CMC Warta Zawiercie - Guaguas Las Palmas",
+"01:00|Siatkówka mężczyzn: Liga Mistrzów - mecz: Bogdanka LUK Lublin - Mladost Zagrzeb",
+"03:00|Siatkówka mężczyzn: Liga Mistrzów - mecz: PGE Projekt Warszawa - VC Greenyard Maaseik"
+],
+"tvps": [
+"07:40|Piłka nożna kobiet: Eliminacje mistrzostw świata - rewanżowy mecz barażowy: Irlandia - Polska",
+"17:50|Piłka ręczna kobiet: Mistrzostwa Europy 2026 - mecz 2. rundy fazy grupowej: Niemcy - Polska",
+"20:20|Piłka nożna: Betclic 1. Liga - mecz: Arka Gdynia - Odra Opole",
+"02:00|Koszykówka mężczyzn: Puchar NBA - mecz finałowy: Boston Celtics - San Antonio Spurs"
+],
+"ps2": [
+"06:00|Piłka ręczna mężczyzn: Liga Mistrzów - mecz: ORLEN Wisła Płock - Füchse Berlin",
+"12:30|Siatkówka mężczyzn: Liga Mistrzów - mecz: PGE Projekt Warszawa - VC Greenyard Maaseik",
+"17:20|Siatkówka kobiet: TAURON Liga Kobiet - mecz: #VolleyWrocław - BKS ZGO Bielsko-Biała",
+"20:10|Koszykówka mężczyzn: PGE Basket Liga - mecz: Arriva LOTTO Twarde Pierniki Toruń - Energa Czarni Słupsk",
+"22:30|Piłka ręczna mężczyzn: Liga Mistrzów - mecz: Industria Kielce - Sporting CP"
+],
+"pse1": [
+"07:00|Piłka nożna: Liga Europy UEFA - mecz: AZ Alkmaar - SK Sturm Graz",
+"17:00|Piłka nożna: Liga Europy UEFA - mecz: Olympique Marsylia - Celta Vigo",
+"19:00|Piłka nożna: Liga Europy UEFA - mecz: FC Salzburg - AC Sparta Praga",
+"21:00|Piłka nożna: Liga Europy UEFA - mecz: Hapoel Beer Sheva FC - Juventus FC",
+"23:00|Piłka nożna: Liga Europy UEFA - mecz: SL Benfica - OFI Kreta FC"
+],
+"pse2": [
+"07:00|Siatkówka mężczyzn: TAURON Liga - mecz: Asseco Resovia Rzeszów - Stilon Gorzów",
+"09:00|Siatkówka mężczyzn: TAURON Liga - mecz: Aluron CMC Warta Zawiercie - Neonet Norwid Częstochowa",
+"11:00|Siatkówka kobiet: TAURON Liga Kobiet - mecz: PGE Budowlani Łódź - LOTTO Chemik Police",
+"13:00|Siatkówka mężczyzn: TAURON Liga - mecz: Bogdanka LUK Lublin - Podziemia Kredowe ChKS Chełm",
+"15:00|Siatkówka mężczyzn: TAURON Liga - mecz: GKS Katowice - Energa Trefl Gdańsk",
+"17:20|Siatkówka kobiet: TAURON Liga Kobiet - mecz: #VolleyWrocław - BKS ZGO Bielsko-Biała",
+"20:30|Siatkówka mężczyzn: TAURON Liga - mecz: ZAKSA Kędzierzyn-Koźle - PGE Projekt Warszawa",
+"23:00|Siatkówka kobiet: TAURON Liga Kobiet - mecz: #VolleyWrocław - BKS ZGO Bielsko-Biała",
+"01:00|Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz 1/8 finału: Polska - Łotwa"
+],
+"pse4": [
+"07:00|Koszykówka mężczyzn: PGE Basket Liga - mecz: Anwil Włocławek - MKS Dąbrowa Górnicza",
+"09:00|Koszykówka mężczyzn: PGE Basket Liga - mecz: Legia Warszawa - Euvic GTK Gliwice",
+"11:00|Koszykówka mężczyzn: EuroCup - mecz: Le Mans Sarthe Basket - Bertram Derthona Tortona",
+"13:00|Koszykówka mężczyzn: PGE Basket Liga - mecz: Energa Trefl Sopot - Zastal Zielona Góra",
+"15:00|Koszykówka mężczyzn: PGE Basket Liga - mecz: Legia Warszawa - Euvic GTK Gliwice",
+"18:00|Koszykówka mężczyzn: PGE Basket Liga - mecz: Górnik Zamek Książ Wałbrzych - Arriva LOTTO Twarde Pierniki Toruń",
+"20:10|Koszykówka mężczyzn: Euroliga - mecz: Panathinaikos AKTOR Ateny - Olympiacos Pireus",
+"22:00|Koszykówka mężczyzn: PGE Basket Liga - mecz: Legia Warszawa - Euvic GTK Gliwice",
+"00:00|Piłka nożna: Liga Konferencji UEFA - rewanżowy mecz 1/8 finału: Raków Częstochowa - ACF Fiorentina"
+],
+"e1": [
+"07:00|Piłka nożna: Liga niemiecka - mecz: FC Schalke 04 - Borussia Dortmund",
+"09:00|Piłka nożna: Liga włoska - mecz: Bologna FC - AS Roma",
+"16:00|Piłka nożna: Liga włoska - mecz: AC Milan - Parma Calcio 1913",
+"18:25|Piłka nożna: 2. liga niemiecka - mecz: 1. FC Magdeburg - 1. FC Nürnberg",
+"20:40|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio",
+"02:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio"
+],
+"e2": [
+"06:00|Piłka nożna: Liga niemiecka - mecz: RB Lipsk - 1. FSV Mainz 05",
+"10:00|Piłka nożna: Liga francuska - mecz: Toulouse FC - Paris Saint-Germain",
+"12:00|Piłka nożna: Liga niemiecka - mecz: FC Schalke 04 - Borussia Dortmund",
+"14:00|Piłka nożna: Liga włoska - mecz: Bologna FC - AS Roma",
+"16:00|Piłka nożna: Liga niemiecka - mecz: FC Bayern Monachium - SC Paderborn 07",
+"20:20|Piłka nożna: Liga niemiecka - mecz: Hamburger SV - FC Schalke 04",
+"00:00|Piłka nożna: Liga francuska - mecz: AJ Auxerre - Toulouse FC",
+"04:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio"
+],
+"e3": [
+"06:00|Piłka nożna: Liga włoska - mecz: Bologna FC - AS Roma",
+"08:00|Piłka nożna: Liga portugalska - mecz: CD Santa Clara - FC Porto",
+"12:00|Piłka nożna: Liga włoska - mecz: ACF Fiorentina - Cagliari Calcio",
+"14:00|Piłka nożna: Liga francuska - mecz: Paris FC - Le Mans FC",
+"18:25|Piłka nożna: 2. liga niemiecka - mecz: DSC Arminia Bielefeld - FC Kaiserslautern",
+"20:40|Piłka nożna: Liga francuska - mecz: AJ Auxerre - Toulouse FC",
+"02:00|Piłka nożna: Liga portugalska - mecz: Sporting CP - CS Maritimo",
+"04:00|Piłka nożna: Liga francuska - mecz: AJ Auxerre - Toulouse FC"
+],
+"psp1": [
+"07:00|Piłka nożna: Liga Europy UEFA - mecz: AC Milan - Sunderland AFC",
+"10:30|Piłka nożna: Liga Europy UEFA - mecz: Jagiellonia Białystok - Crystal Palace FC",
+"12:30|Piłka nożna: Liga Europy UEFA - mecz: Lech Poznań - Ferencvárosi TC",
+"16:30|Piłka nożna: Liga Europy UEFA - mecz: Hapoel Beer Sheva FC - Juventus FC",
+"22:00|Piłka nożna: Liga Europy UEFA - mecz: Jagiellonia Białystok - Crystal Palace FC",
+"00:00|Piłka nożna: Liga Europy UEFA - mecz: Lech Poznań - Ferencvárosi TC",
+"03:00|Piłka nożna: Liga Europy UEFA - mecz: Bayer 04 Leverkusen - Beşiktaş JK",
+"05:00|Piłka nożna: Liga Europy UEFA - mecz: AFC Bournemouth - FC Viktoria Pilzno"
+],
+"es1": [],
+"es2": [],
+"es3": [],
+"es4": [],
+"cps2": [
+"01:45|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Kraków - Motor Lublin"
+],
+"cpp": [],
+"skl": [
+"09:20|Koszykówka mężczyzn: Liga hiszpańska - mecz: Kosner Baskonia Vitoria-Gasteiz - Kids&Us Manresa",
+"11:25|Koszykówka mężczyzn: Liga hiszpańska - mecz: Unicaja Malaga - Barca",
+"13:40|Koszykówka mężczyzn: Liga hiszpańska - mecz: FIATC Girona - Surne Bilbao Basket",
+"16:05|Koszykówka mężczyzn: Liga hiszpańska - mecz: Barca - Rio Breogan",
+"20:00|Koszykówka mężczyzn: Liga hiszpańska - mecz: FIATC Girona - CB San Pablo Burgos",
+"21:45|Koszykówka mężczyzn: Liga hiszpańska - mecz: Real Madryt - UCAM Murcia",
+"03:40|Koszykówka mężczyzn: Liga hiszpańska - mecz: UCAM Murcia - Unicaja Malaga"
+],
+"pse3": [
+"23:00|Piłka nożna: Liga Konferencji UEFA - mecz: Legia Warszawa - AC Sparta Praga"
+]
+},
+"2026-12-12": {
+"cps1": [
+"06:40|Piłka nożna: PKO BP Ekstraklasa - mecz: Legia Warszawa - Pogoń Szczecin",
+"09:00|Piłka nożna: Liga hiszpańska - mecz: Elche CF - Sevilla FC",
+"13:55|Piłka nożna: Liga hiszpańska - mecz: UD Levante - CD Alaves",
+"16:10|Piłka nożna: Liga hiszpańska - mecz: Villarreal CF - Rayo Vallecano",
+"18:25|Piłka nożna: Liga hiszpańska - mecz: Malaga CF - FC Barcelona",
+"02:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Śląsk Wrocław - Górnik Zabrze"
+],
+"cps3": [
+"06:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Raków Częstochowa",
+"08:45|Piłka nożna: PKO BP Ekstraklasa - mecz: Legia Warszawa - Pogoń Szczecin",
+"12:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Raków Częstochowa",
+"14:40|Piłka nożna: PKO BP Ekstraklasa - mecz: Wieczysta Kraków - Radomiak Radom",
+"17:25|Piłka nożna: PKO BP Ekstraklasa - mecz: Motor Lublin - Widzew Łódź",
+"20:10|Piłka nożna: PKO BP Ekstraklasa - mecz: Śląsk Wrocław - Górnik Zabrze",
+"00:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Wieczysta Kraków - Radomiak Radom",
+"03:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Motor Lublin - Widzew Łódź"
+],
+"cps4": [
+"06:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Legia Warszawa - Pogoń Szczecin",
+"09:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Raków Częstochowa",
+"11:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Legia Warszawa - Pogoń Szczecin",
+"14:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Raków Częstochowa",
+"19:45|Piłka nożna: PKO BP Ekstraklasa - mecz: Motor Lublin - Widzew Łódź",
+"22:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Śląsk Wrocław - Górnik Zabrze",
+"01:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Motor Lublin - Widzew Łódź"
+],
+"cpe1": [
+"13:25|Piłka nożna: Liga angielska - mecz: Fulham FC - Brentford FC",
+"15:55|Piłka nożna: Liga angielska - mecz: Liverpool FC - Leeds United FC",
+"18:25|Piłka nożna: Liga angielska - mecz: Manchester City FC - Chelsea FC",
+"20:55|Piłka nożna: Liga angielska - mecz: Ipswich Town FC - Newcastle United FC",
+"23:15|Piłka nożna: Liga Mistrzów UEFA - mecz: Arsenal FC - Real Madryt CF"
+],
+"cpe2": [
+"06:00|Piłka nożna: Liga Mistrzów UEFA - mecz: Liverpool FC - FC Porto",
+"08:20|Piłka nożna: Liga Mistrzów UEFA - mecz: SSC Napoli - Club Brugge KV",
+"10:40|Piłka nożna: Liga Mistrzów UEFA - mecz: Arsenal FC - Real Madryt CF",
+"13:00|Piłka nożna: Liga Mistrzów UEFA - mecz: FC Barcelona - Manchester City FC",
+"15:55|Piłka nożna: Liga angielska - mecz: Ipswich Town FC - Newcastle United FC",
+"18:30|Piłka nożna: Liga angielska - mecz: Fulham FC - Brentford FC",
+"21:00|Piłka nożna: Liga angielska - mecz: Liverpool FC - Leeds United FC",
+"23:55|Piłka nożna: Liga angielska - mecz: Manchester City FC - Chelsea FC",
+"03:40|Piłka nożna: Liga angielska - mecz: Ipswich Town FC - Newcastle United FC"
+],
+"cpe3": [],
+"cpe4": [],
+"cpe5": [],
+"cpe6": [],
+"ps1": [
+"06:00|Siatkówka mężczyzn: Liga Mistrzów - mecz: PGE Projekt Warszawa - VC Greenyard Maaseik",
+"11:50|Siatkówka kobiet: TAURON Liga Kobiet - mecz: KS DevelopRes Rzeszów - PGE Budowlani Łódź",
+"14:45|Siatkówka mężczyzn: TAURON Liga - mecz: Jastrzębie Barkom - Energa Indykpol AZS Olsztyn",
+"17:20|Siatkówka mężczyzn: TAURON Liga - mecz: Podziemia Kredowe ChKS Chełm - PGE GieK Skra Bełchatów",
+"19:50|Siatkówka kobiet: Klubowe mistrzostwa świata - mecz półfinałowy",
+"23:50|Siatkówka kobiet: Klubowe mistrzostwa świata - mecz półfinałowy"
+],
+"tvps": [
+"07:25|Piłka nożna: Betclic 1. Liga - mecz: Arka Gdynia - Odra Opole",
+"09:45|Koszykówka mężczyzn: Puchar NBA - mecz finałowy"
+],
+"ps2": [
+"12:30|Koszykówka mężczyzn: PGE Basket Liga - mecz: Górnik Zamek Książ Wałbrzych - WKS Śląsk Wrocław",
+"17:25|Koszykówka mężczyzn: PGE Basket Liga - mecz: Enea Łaciate Astoria Bydgoszcz - Anwil Włocławek"
+],
+"pse2": [],
+"pse4": [],
+"e2": [
+"06:00|Piłka nożna: Liga niemiecka - mecz: Hamburger SV - FC Schalke 04",
+"10:00|Piłka nożna: Liga francuska - mecz: AJ Auxerre - Toulouse FC",
+"12:55|Piłka nożna: 2. liga niemiecka - mecz: Holstein Kiel - Hannover 96",
+"15:20|Piłka nożna: Liga niemiecka - mecz: 1. FC Köln - RB Lipsk",
+"17:55|Piłka nożna: Liga włoska - mecz: US Lecce - US Sassuolo Calcio",
+"20:40|Piłka nożna: Liga francuska - mecz: OGC Nice - RC Lens",
+"00:00|Piłka nożna: Liga francuska - mecz: Paris Saint-Germain - Paris FC",
+"04:00|Piłka nożna: Liga włoska - mecz: US Lecce - US Sassuolo Calcio"
+],
+"e3": [
+"06:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio",
+"08:00|Piłka nożna: Liga portugalska - mecz: Sporting CP - CS Maritimo",
+"12:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio",
+"14:55|Piłka nożna: Liga włoska - mecz: Cagliari Calcio - Venezia FC",
+"17:10|Piłka nożna: Liga francuska - mecz: Paris Saint-Germain - Paris FC",
+"19:40|Piłka nożna: Liga niemiecka - mecz: 1. FC Köln - RB Lipsk",
+"21:25|Piłka nożna: Liga portugalska - mecz: Gil Vicente FC - Sporting CP",
+"02:00|Piłka nożna: Liga portugalska - mecz: Gil Vicente FC - Sporting CP",
+"04:00|Piłka nożna: Liga francuska - mecz: Angers SCO - RC Strasbourg"
+],
+"e4": [
+"06:00|Piłka nożna: Liga francuska - mecz: AJ Auxerre - Toulouse FC",
+"08:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio",
+"10:00|Piłka nożna: Liga portugalska - mecz: Sporting CP - CS Maritimo",
+"12:55|Piłka nożna: 2. liga niemiecka - mecz: Eintracht Brunszwik TSV - Karlsruher SC",
+"18:00|Piłka nożna: Liga włoska - mecz: Venezia FC - US Sassuolo Calcio",
+"20:40|Piłka nożna: Liga francuska - mecz: Angers SCO - RC Strasbourg",
+"04:00|Piłka nożna: Liga włoska - mecz: Cagliari Calcio - Venezia FC"
+],
+"psp1": [],
+"es1": [],
+"es2": [],
+"es3": [
+"09:00|Żużel: Grand Prix Niemiec",
+"10:00|Żużel: Grand Prix Czech",
+"11:00|Żużel: Grand Prix Wielkiej Brytanii - 1. wyścig",
+"02:30|Koszykówka mężczyzn: NBA - mecz: Miami Heat - New York Knicks"
+],
+"es4": [
+"21:00|Żużel: Grand Prix Niemiec",
+"22:00|Żużel: Grand Prix Czech",
+"23:00|Żużel: Grand Prix Wielkiej Brytanii - 1. wyścig"
+],
+"cps2": [],
+"cpp": [],
+"skl": [
+"16:10|Koszykówka mężczyzn: Liga hiszpańska - mecz: Barca - Valencia Basket",
+"21:00|Koszykówka mężczyzn: Liga hiszpańska - mecz: Rio Breogan - Real Madryt",
+"22:45|Koszykówka mężczyzn: Liga hiszpańska - mecz: UCAM Murcia - Barca",
+"01:25|Koszykówka mężczyzn: Liga hiszpańska - mecz: Unicaja Malaga - La Laguna Tenerife"
+]
+},
+"2026-12-13": {
+"cps1": [
+"06:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Motor Lublin - Widzew Łódź",
+"11:50|Piłka nożna: Liga hiszpańska - mecz: Malaga CF - FC Barcelona",
+"13:55|Piłka nożna: Liga hiszpańska - mecz: Real Betis Balompie - Racing Santander",
+"16:10|Piłka nożna: Liga hiszpańska - mecz: RC Deportivo La Coruna - Athletic Club",
+"01:15|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Wisła Kraków"
+],
+"cpe1": [
+"06:00|Piłka nożna: Liga angielska - mecz: Liverpool FC - Leeds United FC",
+"08:20|Piłka nożna: Liga angielska - mecz: Manchester City FC - Chelsea FC",
+"14:55|Piłka nożna: Liga angielska - mecz: Arsenal FC - AFC Bournemouth",
+"17:25|Piłka nożna: Liga angielska - mecz: Coventry City FC - Aston Villa FC",
+"19:55|Piłka nożna: Liga angielska - mecz: Crystal Palace FC - Manchester United FC",
+"03:30|Piłka nożna: Liga Mistrzów UEFA - mecz: FC Barcelona - Manchester City FC"
+],
+"cps3": [
+"07:10|Piłka nożna: PKO BP Ekstraklasa - mecz: Śląsk Wrocław - Górnik Zabrze",
+"12:10|Piłka nożna: PKO BP Ekstraklasa - mecz: Korona Kielce - Jagiellonia Białystok",
+"14:40|Piłka nożna: PKO BP Ekstraklasa - mecz: Cracovia - Lech Poznań",
+"17:25|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Wisła Kraków",
+"22:40|Piłka nożna: PKO BP Ekstraklasa - mecz: Korona Kielce - Jagiellonia Białystok",
+"01:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Cracovia - Lech Poznań",
+"03:30|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Wisła Kraków"
+],
+"cps4": [
+"06:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Wieczysta Kraków - Radomiak Radom",
+"08:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Motor Lublin - Widzew Łódź",
+"14:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Korona Kielce - Jagiellonia Białystok",
+"17:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Cracovia - Lech Poznań",
+"19:30|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Wisła Kraków",
+"01:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Korona Kielce - Jagiellonia Białystok"
+],
+"cpe2": [
+"06:00|Piłka nożna: Liga angielska - mecz: Fulham FC - Brentford FC",
+"08:20|Piłka nożna: Liga angielska - mecz: Liverpool FC - Leeds United FC",
+"11:45|Piłka nożna: Liga angielska - mecz: Manchester City FC - Chelsea FC",
+"14:55|Piłka nożna: Liga angielska - multiPremier League",
+"17:50|Piłka nożna: Liga angielska - mecz: Arsenal FC - AFC Bournemouth",
+"20:10|Piłka nożna: Liga angielska - mecz: Coventry City FC - Aston Villa FC",
+"22:35|Piłka nożna: Liga angielska - mecz: Crystal Palace FC - Manchester United FC"
+],
+"ps1": [
+"12:30|Koszykówka mężczyzn: PGE Basket Liga - mecz: Zastal Zielona Góra - AMW Arka Gdynia",
+"14:45|Siatkówka mężczyzn: TAURON Liga - mecz: Ślepsk Malow Suwałki - Asseco Resovia Rzeszów",
+"17:50|Siatkówka mężczyzn: TAURON Liga - mecz: Energa Trefl Gdańsk - ZAKSA Kędzierzyn-Koźle",
+"20:20|Siatkówka mężczyzn: TAURON Liga - mecz: Neonet Norwid Częstochowa - Bogdanka LUK Lublin",
+"23:50|Siatkówka kobiet: Klubowe mistrzostwa świata - mecz finałowy"
+],
+"tvps": [
+"06:50|Piłka nożna: Betclic 1. Liga - mecz: Pogoń Grodzisk Mazowiecki - Lechia Gdańsk",
+"17:20|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Wisła Kraków",
+"21:30|Koszykówka mężczyzn: NBA - mecz: Oklahoma City Thunder - Toronto Raptors",
+"01:20|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Wisła Kraków"
+],
+"ps2": [
+"08:30|Koszykówka mężczyzn: PGE Basket Liga - mecz: Górnik Zamek Książ Wałbrzych - WKS Śląsk Wrocław",
+"15:00|Piłka ręczna mężczyzn: LOTTO Superliga - mecz: Corotop Gwardia Opole - Zepter KPR Legionowo",
+"19:50|Siatkówka kobiet: Klubowe mistrzostwa świata - mecz o 3. miejsce"
+],
+"pse2": [],
+"pse4": [],
+"psp1": [],
+"e1": [
+"07:00|Piłka nożna: Liga niemiecka - mecz: Borussia Dortmund - FC Augsburg",
+"09:00|Piłka nożna: Liga włoska - mecz: Cagliari Calcio - Venezia",
+"12:25|Piłka nożna: Liga włoska - mecz: SS Lazio - AS Roma",
+"14:55|Piłka nożna: Liga włoska - mecz: Inter Mediolan - Torino FC",
+"17:25|Piłka nożna: Liga niemiecka - mecz: TSG 1899 Hoffenheim - FC Bayern Monachium",
+"20:40|Piłka nożna: Liga włoska - mecz: SSC Napoli - AC Milan",
+"02:00|Piłka nożna: Liga włoska - mecz: SS Lazio - AS Roma"
+],
+"e2": [
+"06:00|Piłka nożna: Liga niemiecka - mecz: 1. FC Köln - RB Lipsk",
+"10:00|Piłka nożna: Liga francuska - mecz: OGC Nice - RC Lens",
+"12:00|Piłka nożna: Liga niemiecka - mecz: Borussia Dortmund - FC Augsburg",
+"14:55|Piłka nożna: Liga francuska - mecz: FC Lorient - Lille OSC",
+"17:55|Piłka nożna: Liga włoska - mecz: Parma Calcio 1913 - ACF Fiorentina",
+"21:25|Piłka nożna: Liga portugalska - mecz: FC Porto - Estrela Amadora",
+"00:00|Piłka nożna: Liga francuska - mecz: FC Lorient - Lille OSC",
+"04:00|Piłka nożna: Liga włoska - mecz: Inter Mediolan - Torino FC"
+],
+"es3": [
+"09:00|Koszykówka mężczyzn: NBA - mecz: Miami Heat - New York Knicks",
+"10:30|Żużel: Grand Prix Polski",
+"11:20|Żużel: Grand Prix Szwecji",
+"15:00|Koszykówka mężczyzn: NBA - mecz: Miami Heat - New York Knicks",
+"16:30|Żużel: Grand Prix Polski",
+"17:30|Żużel: Grand Prix Szwecji",
+"21:00|Koszykówka mężczyzn: NBA - mecz: Miami Heat - New York Knicks"
+],
+"e3": [
+"06:00|Piłka nożna: Liga włoska - mecz: Como 1907 - Bologna FC",
+"08:00|Piłka nożna: Liga portugalska - mecz: Gil Vicente FC - Sporting CP",
+"12:00|Piłka nożna: Liga włoska - mecz: Cagliari Calcio - Venezia FC",
+"15:20|Piłka nożna: Liga niemiecka - mecz: 1. FSV Mainz 05 - SC Freiburg",
+"18:00|Piłka nożna: Liga włoska - mecz: SS Lazio - AS Roma",
+"20:40|Piłka nożna: Liga francuska - mecz: Olympique Lyon - Olympique Marsylia",
+"02:00|Piłka nożna: Liga portugalska - mecz: FC Porto - Estrela Amadora",
+"04:00|Piłka nożna: Liga francuska - mecz: Stade Rennais FC - AS Monaco"
+],
+"e4": [
+"06:00|Piłka nożna: Liga francuska - mecz: OGC Nice - RC Lens",
+"08:00|Piłka nożna: Liga włoska - mecz: US Lecce - US Sassuolo Calcio",
+"10:00|Piłka nożna: Liga portugalska - mecz: Gil Vicente FC - Sporting CP",
+"13:25|Piłka nożna: 2. liga niemiecka - mecz: SpVgg Greuther Fürth - VfL Wolfsburg",
+"17:10|Piłka nożna: Liga francuska - mecz: Stade Rennais FC - AS Monaco",
+"19:20|Piłka nożna: Liga niemiecka - mecz: Werder Brema - Bayer 04 Leverkusen",
+"22:00|Piłka nożna: Liga włoska - mecz: Parma Calcio 1913 - ACF Fiorentina",
+"00:00|Piłka nożna: Liga niemiecka - mecz: 1. FSV Mainz 05 - SC Freiburg",
+"04:00|Piłka nożna: Liga włoska - mecz: Cagliari Calcio - Venezia FC"
+],
+"es4": [
+"07:00|Żużel: Grand Prix Szwecji",
+"12:00|Koszykówka mężczyzn: NBA - mecz: Miami Heat - New York Knicks",
+"13:30|Żużel: Grand Prix Wielkiej Brytanii - 2. wyścig",
+"18:00|Koszykówka mężczyzn: NBA - mecz: Miami Heat - New York Knicks",
+"21:00|Żużel: Grand Prix Wielkiej Brytanii - 2. wyścig",
+"22:00|Żużel: Grand Prix Polski",
+"23:00|Żużel: Grand Prix Szwecji"
+],
+"psp2": [],
+"pse1": [],
+"es1": [],
+"cpe3": [
+"14:55|Piłka nożna: Liga angielska - mecz: Brighton & Hove Albion FC - Everton FC"
+],
+"cpe4": [],
+"cpe5": [
+"14:55|Piłka nożna: Liga angielska - mecz: Sunderland AFC - Nottingham Forest FC"
+],
+"cps2": [],
+"skl": [
+"12:00|Koszykówka mężczyzn: Liga hiszpańska - mecz: Surne Bilbao Basket - Casademont Saragossa",
+"19:00|Koszykówka mężczyzn: Liga hiszpańska - mecz: CB San Pablo Burgos - Barca",
+"20:45|Koszykówka mężczyzn: Liga hiszpańska - mecz: Rio Breogan - FIATC Girona",
+"23:05|Koszykówka mężczyzn: Liga hiszpańska - mecz: Surne Bilbao Basket - Kids&Us Manresa",
+"01:30|Koszykówka mężczyzn: Liga hiszpańska - mecz: Real Madryt - Surne Bilbao Basket"
+]
+},
+"2026-12-14": {
+"ps1": [
+"17:20|Siatkówka kobiet: TAURON Liga Kobiet - mecz: ITA Tools Stal Mielec - Sokół & Hagric Mogilno",
+"20:20|Siatkówka mężczyzn: TAURON Liga - mecz: Stilon Gorzów - GKS Katowice"
+],
+"cps1": [
+"09:00|Piłka nożna: Liga hiszpańska - mecz: Real Madryt CF - CA Osasuna",
+"11:20|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Wisła Kraków",
+"20:55|Piłka nożna: Liga hiszpańska - mecz: RCD Espanyol - Celta Vigo",
+"02:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Legia Warszawa - Pogoń Szczecin"
+],
+"cps3": [
+"06:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Korona Kielce - Jagiellonia Białystok",
+"11:20|Piłka nożna: PKO BP Ekstraklasa - mecz: Cracovia - Lech Poznań",
+"14:10|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Wisła Kraków",
+"18:55|Piłka nożna: PKO BP Ekstraklasa - mecz: Piast Gliwice - KGHM Zagłębie Lubin",
+"23:30|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Wisła Kraków",
+"03:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Piast Gliwice - KGHM Zagłębie Lubin"
+],
+"cps4": [
+"06:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Cracovia - Lech Poznań",
+"09:00|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Wisła Kraków",
+"14:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Korona Kielce - Jagiellonia Białystok",
+"16:30|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Wisła Kraków",
+"21:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Piast Gliwice - KGHM Zagłębie Lubin",
+"01:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Cracovia - Lech Poznań"
+],
+"cpe1": [
+"06:00|Piłka nożna: Liga angielska - mecz: Coventry City FC - Aston Villa FC",
+"08:15|Piłka nożna: Liga angielska - mecz: Brighton & Hove Albion FC - Everton FC",
+"10:30|Piłka nożna: Liga angielska - mecz: Sunderland AFC - Nottingham Forest FC",
+"12:50|Piłka nożna: Liga angielska - mecz: Manchester City FC - Chelsea FC",
+"15:05|Piłka nożna: Liga angielska - mecz: Liverpool FC - Leeds United FC",
+"20:55|Piłka nożna: Liga angielska - mecz: Hull City AFC - Tottenham Hotspur FC",
+"03:20|Piłka nożna: Liga Mistrzów UEFA - mecz: FC Barcelona - Manchester City FC"
+],
+"cpe2": [
+"06:00|Piłka nożna: Liga angielska - mecz: Brighton & Hove Albion FC - Everton FC",
+"08:20|Piłka nożna: Liga angielska - mecz: Sunderland AFC - Nottingham Forest FC",
+"10:45|Piłka nożna: Liga angielska - mecz: Ipswich Town FC - Newcastle United FC",
+"13:05|Piłka nożna: Liga angielska - mecz: Fulham FC - Brentford FC",
+"15:25|Piłka nożna: Liga angielska - mecz: Liverpool FC - Leeds United FC",
+"17:40|Piłka nożna: Liga angielska - mecz: Manchester City FC - Chelsea FC",
+"20:00|Piłka nożna: Liga angielska - mecz: Crystal Palace FC - Manchester United FC",
+"23:50|Piłka nożna: Liga angielska - mecz: Coventry City FC - Aston Villa FC",
+"02:10|Piłka nożna: Liga angielska - mecz: Hull City AFC - Tottenham Hotspur FC"
+],
+"tvps": [
+"08:05|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Wisła Kraków",
+"13:30|Koszykówka mężczyzn: NBA - mecz: Oklahoma City Thunder - Toronto Raptors",
+"15:30|Piłka nożna: Betclic 1. Liga - mecz: Polonia Warszawa - Puszcza Niepołomice",
+"17:55|Piłka nożna: Betclic 1. Liga - mecz: Chrobry Głogów - Stal Rzeszów"
+],
+"ps2": [
+"06:00|Koszykówka mężczyzn: PGE Basket Liga - mecz: Górnik Zamek Książ Wałbrzych - WKS Śląsk Wrocław"
+],
+"pse2": [],
+"pse4": [],
+"psp1": [],
+"e1": [
+"07:00|Piłka nożna: Liga niemiecka - mecz: Borussia Dortmund - FC Augsburg",
+"09:00|Piłka nożna: Liga włoska - mecz: SS Lazio - AS Roma",
+"12:00|Piłka nożna: Liga portugalska - mecz: FC Porto - Estrela Amadora",
+"18:25|Piłka nożna: Liga włoska - mecz: Atalanta BC - Genoa CFC",
+"20:40|Piłka nożna: Liga włoska - mecz: Juventus FC - AC Monza",
+"02:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio"
+],
+"e2": [
+"06:00|Piłka nożna: Liga niemiecka - mecz: 1. FSV Mainz 05 - SC Freiburg",
+"10:00|Piłka nożna: Liga francuska - mecz: Paris Saint-Germain - Paris FC",
+"12:00|Piłka nożna: Liga niemiecka - mecz: TSG 1899 Hoffenheim - FC Bayern Monachium",
+"14:00|Piłka nożna: Liga włoska - mecz: Inter Mediolan - Torino FC",
+"16:00|Piłka nożna: Liga niemiecka - mecz: Borussia Dortmund - FC Augsburg",
+"20:00|Piłka nożna: Liga włoska - mecz: SS Lazio - AS Roma",
+"00:00|Piłka nożna: Liga francuska - mecz: Olympique Lyon - Olympique Marsylia",
+"04:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio"
+],
+"e3": [
+"06:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio",
+"08:00|Piłka nożna: Liga portugalska - mecz: Gil Vicente FC - Sporting CP",
+"12:00|Piłka nożna: Liga włoska - mecz: Como 1907 - Bologna FC",
+"14:00|Piłka nożna: Liga francuska - mecz: AJ Auxerre - Toulouse FC",
+"18:00|Piłka nożna: Liga włoska - mecz: Cagliari Calcio - Venezia FC",
+"20:00|Piłka nożna: Liga niemiecka - mecz: Hamburger SV - FC Schalke 04",
+"22:00|Piłka nożna: Liga francuska - mecz: Stade Rennais FC - AS Monaco",
+"02:00|Piłka nożna: Liga portugalska - mecz: SL Benfica - SC Braga",
+"04:00|Piłka nożna: Liga francuska - mecz: FC Lorient - Lille OSC"
+],
+"e4": [
+"06:00|Piłka nożna: Liga francuska - mecz: FC Lorient - Lille OSC",
+"08:00|Piłka nożna: Liga włoska - mecz: Cagliari Calcio - Venezia FC",
+"10:00|Piłka nożna: Liga portugalska - mecz: FC Porto - Estrela Amadora",
+"16:00|Piłka nożna: Liga francuska - mecz: Angers SCO - RC Strasbourg",
+"20:00|Piłka nożna: Liga portugalska - mecz: Gil Vicente FC - Sporting CP",
+"22:00|Piłka nożna: Liga włoska - mecz: Atalanta BC - Genoa CFC",
+"00:00|Piłka nożna: Liga niemiecka - mecz: Hamburger SV - FC Schalke 04",
+"04:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio"
+],
+"es3": [
+"09:00|Żużel: Grand Prix Polski",
+"10:00|Żużel: Grand Prix Łotwy",
+"11:00|Żużel: Grand Prix Danii",
+"01:00|Koszykówka mężczyzn: NBA - mecz: Orlando Magic - Philadelphia 76ers"
+],
+"es4": [
+"13:00|Żużel: Grand Prix Polski",
+"14:00|Żużel: Grand Prix Łotwy",
+"15:00|Żużel: Grand Prix Danii",
+"21:00|Żużel: Grand Prix Polski",
+"22:00|Żużel: Grand Prix Łotwy",
+"23:00|Żużel: Grand Prix Danii"
+],
+"es1": [],
+"es2": [],
+"cps2": [],
+"pse3": [],
+"skl": []
+},
+"2026-12-15": {
+"cps1": [
+"08:45|Piłka nożna: Liga hiszpańska - mecz: RCD Espanyol - Celta Vigo",
+"12:35|Piłka nożna: PKO BP Ekstraklasa - mecz: Cracovia - Lech Poznań",
+"15:45|Piłka nożna: Liga hiszpańska - mecz: RCD Espanyol - Celta Vigo",
+"02:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Legia Warszawa - Pogoń Szczecin"
+],
+"ps1": [
+"15:50|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Volei Renata Campinas - Ziraat Bankkart",
+"19:20|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Aluron CMC Warta Zawiercie - Foolad Sirjan Iranian",
+"03:00|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Aluron CMC Warta Zawiercie - Foolad Sirjan Iranian"
+],
+"cps2": [],
+"cps3": [
+"08:45|Piłka nożna: PKO BP Ekstraklasa - mecz: Piast Gliwice - KGHM Zagłębie Lubin",
+"15:45|Piłka nożna: PKO BP Ekstraklasa - mecz: Piast Gliwice - KGHM Zagłębie Lubin",
+"20:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Legia Warszawa - Pogoń Szczecin",
+"03:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Raków Częstochowa"
+],
+"cps4": [
+"06:00|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Wisła Kraków",
+"11:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Piast Gliwice - KGHM Zagłębie Lubin",
+"13:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Korona Kielce - Jagiellonia Białystok",
+"16:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Cracovia - Lech Poznań",
+"18:30|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Wisła Kraków",
+"01:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Wieczysta Kraków - Radomiak Radom"
+],
+"cpp": [],
+"cpe1": [
+"08:15|Piłka nożna: Liga angielska - mecz: Hull City AFC - Tottenham Hotspur FC",
+"20:45|Piłka nożna: Liga angielska - mecz: Arsenal FC - AFC Bournemouth",
+"03:05|Piłka nożna: Liga Mistrzów UEFA - mecz: FC Barcelona - Manchester City FC"
+],
+"cpe2": [
+"06:00|Piłka nożna: Liga angielska - mecz: Ipswich Town FC - Newcastle United FC",
+"08:20|Piłka nożna: Liga angielska - mecz: Arsenal FC - AFC Bournemouth",
+"10:45|Piłka nożna: Liga angielska - mecz: Hull City AFC - Tottenham Hotspur FC",
+"13:05|Piłka nożna: Liga angielska - mecz: Fulham FC - Brentford FC",
+"15:25|Piłka nożna: Liga angielska - mecz: Coventry City FC - Aston Villa FC",
+"18:50|Piłka nożna: Liga Mistrzów UEFA - mecz: FC Bayern Monachium - SK Slavia Praga",
+"21:10|Piłka nożna: Liga Mistrzów UEFA - mecz: FC Barcelona - Manchester City FC",
+"01:15|Piłka nożna: Liga Mistrzów UEFA - mecz: Aston Villa FC - Paris Saint-Germain"
+],
+"cpe3": [],
+"cpe4": [],
+"cpe5": [],
+"cpe6": [],
+"cpe7": [],
+"ps2": [
+"16:50|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Jakarta Bhayangkara Presisi - Al-Ahly SC",
+"20:55|Piłka nożna: Puchar Włoch - mecz 1/8 finału: Bologna FC - Palermo FC"
+],
+"pse1": [],
+"pse2": [],
+"pse3": [],
+"psp1": [],
+"pse4": [
+"18:10|Koszykówka mężczyzn: Euroliga - mecz: Anadolu Efes Stambuł - Partizan Mozzart Bet Belgrad",
+"19:55|Koszykówka mężczyzn: EuroCup - mecz: Napoli Basketball - WKS Śląsk Wrocław"
+],
+"tvps": [
+"08:00|Koszykówka mężczyzn: Puchar NBA - mecz finałowy",
+"10:25|Piłka nożna: Betclic 1. Liga - mecz: Chrobry Głogów - Stal Rzeszów",
+"14:00|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Wisła Kraków",
+"19:50|Koszykówka mężczyzn: Liga Mistrzów - mecz: Legia Warszawa - KK Cibona Zagrzeb",
+"23:35|Piłka nożna: Puchar Ligi Angielskiej - mecz ćwierćfinałowy: Manchester City FC - Bradford City AFC"
+],
+"e1": [
+"07:00|Piłka nożna: Liga niemiecka - mecz: TSG 1899 Hoffenheim - FC Bayern Monachium",
+"09:00|Piłka nożna: Liga włoska - mecz: Juventus FC - AC Monza",
+"12:00|Piłka nożna: Liga portugalska - mecz: SL Benfica - SC Braga",
+"16:00|Piłka nożna: Liga włoska - mecz: SS Lazio - AS Roma",
+"18:00|Piłka nożna: Liga niemiecka - mecz: Borussia Dortmund - FC Augsburg",
+"02:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio"
+],
+"e2": [
+"06:00|Piłka nożna: Liga niemiecka - mecz: Borussia Dortmund - FC Augsburg",
+"10:00|Piłka nożna: Liga francuska - mecz: OGC Nice - RC Lens",
+"12:00|Piłka nożna: Liga niemiecka - mecz: 1. FSV Mainz 05 - SC Freiburg",
+"14:00|Piłka nożna: Liga włoska - mecz: SSC Napoli - AC Milan",
+"16:00|Piłka nożna: Liga niemiecka - mecz: TSG 1899 Hoffenheim - FC Bayern Monachium",
+"20:00|Piłka nożna: Liga włoska - mecz: Inter Mediolan - Torino FC",
+"00:00|Piłka nożna: Liga francuska - mecz: Paris Saint-Germain - Paris FC",
+"04:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio"
+],
+"e3": [
+"06:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio",
+"08:00|Piłka nożna: Liga portugalska - mecz: FC Porto - Estrela Amadora",
+"12:00|Piłka nożna: Liga włoska - mecz: Atalanta BC - Genoa CFC",
+"14:00|Piłka nożna: Liga francuska - mecz: Angers SCO - RC Strasbourg",
+"18:00|Piłka nożna: Liga włoska - mecz: Como 1907 - Bologna FC",
+"20:00|Piłka nożna: Liga niemiecka - mecz: Borussia Mönchengladbach - Eintracht Frankfurt",
+"22:00|Piłka nożna: Liga francuska - mecz: AJ Auxerre - Toulouse FC",
+"02:00|Piłka nożna: Liga portugalska - mecz: Gil Vicente FC - Sporting CP",
+"04:00|Piłka nożna: Liga francuska - mecz: Stade Rennais FC - AS Monaco"
+],
+"psp2": [],
+"es1": [],
+"es2": [],
+"e4": [
+"06:00|Piłka nożna: Liga francuska - mecz: Stade Rennais FC - AS Monaco",
+"08:00|Piłka nożna: Liga włoska - mecz: Como 1907 - Bologna FC",
+"10:00|Piłka nożna: Liga portugalska - mecz: SL Benfica - SC Braga",
+"14:00|Piłka nożna: Liga niemiecka - mecz: Werder Brema - Bayer 04 Leverkusen",
+"16:00|Piłka nożna: Liga francuska - mecz: FC Lorient - Lille OSC",
+"20:00|Piłka nożna: Liga portugalska - mecz: FC Porto - Estrela Amadora",
+"22:00|Piłka nożna: Liga włoska - mecz: Cagliari Calcio - Venezia FC",
+"04:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio"
+],
+"es3": [
+"09:00|Koszykówka mężczyzn: NBA - mecz: Orlando Magic - Philadelphia 76ers",
+"15:00|Koszykówka mężczyzn: NBA - mecz: Orlando Magic - Philadelphia 76ers",
+"21:00|Koszykówka mężczyzn: NBA - mecz: Orlando Magic - Philadelphia 76ers",
+"02:00|Koszykówka mężczyzn: NBA - mecz: Cleveland Cavaliers - San Antonio Spurs",
+"04:30|Koszykówka mężczyzn: NBA - mecz: Orlando Magic - Philadelphia 76ers",
+"05:00|Koszykówka mężczyzn: NBA - mecz: Portland Trail Blazers - Denver Nuggets"
+],
+"es4": [
+"12:00|Koszykówka mężczyzn: NBA - mecz: Orlando Magic - Philadelphia 76ers",
+"13:30|Żużel: Grand Prix Polski",
+"18:00|Koszykówka mężczyzn: NBA - mecz: Orlando Magic - Philadelphia 76ers",
+"21:00|Żużel: Grand Prix Polski"
+],
+"skl": [
+"11:25|Koszykówka mężczyzn: Liga hiszpańska - mecz: Surne Bilbao Basket - Kids&Us Manresa",
+"13:40|Koszykówka mężczyzn: Liga hiszpańska - mecz: Barca - Leyma Coruna",
+"15:35|Koszykówka mężczyzn: Liga hiszpańska - mecz: FIATC Girona - UCAM Murcia"
+]
+},
+"2026-12-16": {
+"cps1": [
+"09:00|Piłka nożna: Liga hiszpańska - mecz: Malaga CF - FC Barcelona",
+"11:20|Piłka nożna: PKO BP Ekstraklasa - mecz: Piast Gliwice - KGHM Zagłębie Lubin",
+"15:40|Piłka nożna: Liga hiszpańska - mecz: Atletico Madryt - Valencia CF",
+"02:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Jagiellonia Białystok - Pogoń Szczecin"
+],
+"cps2": [],
+"cpp": [],
+"cps3": [
+"06:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Wieczysta Kraków - Radomiak Radom",
+"09:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Motor Lublin - Widzew Łódź",
+"12:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Śląsk Wrocław - Górnik Zabrze",
+"19:55|Piłka nożna: PKO BP Ekstraklasa - mecz: Jagiellonia Białystok - Pogoń Szczecin",
+"03:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Jagiellonia Białystok - Pogoń Szczecin"
+],
+"cps4": [
+"06:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Śląsk Wrocław - Górnik Zabrze",
+"11:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Raków Częstochowa",
+"13:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Legia Warszawa - Pogoń Szczecin",
+"16:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Piast Gliwice - KGHM Zagłębie Lubin",
+"22:15|Piłka nożna: PKO BP Ekstraklasa - mecz: Jagiellonia Białystok - Pogoń Szczecin",
+"01:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Śląsk Wrocław - Górnik Zabrze"
+],
+"cpe1": [
+"06:00|Piłka nożna: Liga Mistrzów UEFA - mecz: Arsenal FC - Real Madryt CF",
+"08:20|Piłka nożna: Liga Mistrzów UEFA - mecz: Liverpool FC - FC Porto",
+"10:45|Piłka nożna: Liga Mistrzów UEFA - mecz: Aston Villa FC - Paris Saint-Germain",
+"16:25|Piłka nożna: Liga angielska - mecz: Manchester City FC - Chelsea FC"
+],
+"cpe2": [
+"07:40|Piłka nożna: Liga Mistrzów UEFA - mecz: AEK Ateny - Galatasaray SK",
+"10:05|Piłka nożna: Liga angielska - mecz: Coventry City FC - Aston Villa FC",
+"12:30|Piłka nożna: Liga angielska - mecz: Liverpool FC - Leeds United FC",
+"15:55|Piłka nożna: Liga Mistrzów UEFA - mecz: AS Roma - Sporting CP",
+"19:20|Piłka nożna: Liga Mistrzów UEFA - mecz: Arsenal FC - Real Madryt CF",
+"21:40|Piłka nożna: Liga Mistrzów UEFA - mecz: Real Betis Balompie - Como 1907",
+"00:00|Piłka nożna: Liga Mistrzów UEFA - mecz: Liverpool FC - FC Porto",
+"03:15|Piłka nożna: Liga Mistrzów UEFA - mecz: Borussia Dortmund - Inter Mediolan"
+],
+"cpe3": [],
+"cpe4": [],
+"cpe5": [],
+"cpe6": [],
+"cpe7": [],
+"pse1": [],
+"pse3": [],
+"ps1": [
+"14:30|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Aluron CMC Warta Zawiercie - Foolad Sirjan Iranian",
+"17:50|Siatkówka kobiet: Liga Mistrzyń - mecz: KS DevelopRes Rzeszów - Prosecco Doc A.Carraro Imoco Conegliano",
+"20:20|Siatkówka kobiet: Liga Mistrzyń - mecz: VfB Suhl Thüringen - PGE Budowlani Łódź",
+"23:00|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Aluron CMC Warta Zawiercie - Ziraat Bankkart",
+"01:00|Siatkówka kobiet: Liga Mistrzyń - mecz: KS DevelopRes Rzeszów - Prosecco Doc A.Carraro Imoco Conegliano",
+"03:00|Siatkówka kobiet: Liga Mistrzyń - mecz: VfB Suhl Thüringen - PGE Budowlani Łódź"
+],
+"ps2": [
+"15:50|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Volei Renata Campinas - Foolad Sirjan Iranian",
+"19:20|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Aluron CMC Warta Zawiercie - Ziraat Bankkart"
+],
+"pse2": [
+"17:50|Siatkówka kobiet: Liga Mistrzyń - mecz: KS DevelopRes Rzeszów - Prosecco Doc A.Carraro Imoco Conegliano",
+"20:20|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Sir Sicoma Monini Perugia - Al-Ahly SC"
+],
+"pse4": [
+"11:00|Koszykówka mężczyzn: Euroliga - mecz: Anadolu Efes Stambuł - Partizan Mozzart Bet Belgrad",
+"15:00|Koszykówka mężczyzn: EuroCup - mecz: Napoli Basketball - WKS Śląsk Wrocław",
+"17:25|Koszykówka mężczyzn: EuroCup - mecz: Turk Telekom Ankara - Umana Reyer Wenecja",
+"20:25|Koszykówka mężczyzn: Euroliga - mecz: Kosner Baskonia Vitoria-Gasteiz - Barca"
+],
+"psp1": [
+"18:40|Piłka nożna: Puchar Holandii - mecz 2. rundy: GVVV - Feyenoord Rotterdam",
+"20:55|Piłka nożna: Puchar Holandii - mecz 2. rundy: PSV Eindhoven - Vitesse Arnhem"
+],
+"psp2": [],
+"tvps": [
+"08:00|Koszykówka mężczyzn: NBA - mecz: Oklahoma City Thunder - Toronto Raptors",
+"12:20|Piłka nożna: Puchar Ligi Angielskiej - mecz ćwierćfinałowy: Manchester City FC - Bradford City AFC",
+"14:55|Koszykówka mężczyzn: Liga Mistrzów - mecz: Legia Warszawa - KK Cibona Zagrzeb",
+"20:55|Piłka nożna kobiet: Liga Mistrzyń UEFA - mecz: FC Bayern Monachium - FC Barcelona",
+"23:35|Piłka nożna: Puchar Ligi Angielskiej - mecz ćwierćfinałowy: Liverpool FC - AFC Bournemouth"
+],
+"e1": [
+"07:00|Piłka nożna: Liga niemiecka - mecz: 1. FSV Mainz 05 - SC Freiburg",
+"09:00|Piłka nożna: Liga włoska - mecz: Inter Mediolan - Torino FC",
+"12:00|Piłka nożna: Puchar Hiszpanii - mecz 1/16 finału: FC Cartagena - Sevilla FC",
+"16:00|Piłka nożna: Puchar Hiszpanii - mecz 1/16 finału: Zamora CF - Real Betis Balompie",
+"18:00|Piłka nożna: Puchar Hiszpanii - mecz: Real Saragossa - FC Barcelona",
+"20:55|Piłka nożna: Puchar Hiszpanii - mecz 1/16 finału: Arosa SC - Atletico Madryt",
+"02:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio"
+],
+"e2": [
+"06:00|Piłka nożna: Liga niemiecka - mecz: TSG 1899 Hoffenheim - FC Bayern Monachium",
+"10:00|Piłka nożna: Puchar Hiszpanii - mecz 1/16 finału: Real Saragossa - FC Barcelona",
+"12:00|Piłka nożna: Liga niemiecka - mecz: Borussia Dortmund - FC Augsburg",
+"14:00|Piłka nożna: Liga włoska - mecz: SS Lazio - AS Roma",
+"16:00|Piłka nożna: Liga niemiecka - mecz: 1. FSV Mainz 05 - SC Freiburg",
+"18:55|Piłka nożna: Puchar Hiszpanii - mecz 1/16 finału: Reus FC Reddis - Real Sociedad",
+"00:00|Piłka nożna: Puchar Hiszpanii - mecz 1/16 finału: Reus FC Reddis - Real Sociedad",
+"04:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio"
+],
+"e3": [
+"06:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio",
+"08:00|Piłka nożna: Liga portugalska - mecz: SL Benfica - SC Braga",
+"12:00|Piłka nożna: Liga włoska - mecz: US Lecce - US Sassuolo Calcio",
+"14:00|Piłka nożna: Puchar Hiszpanii - mecz 1/16 finału: FC Cartagena - Sevilla FC",
+"18:00|Piłka nożna: Liga włoska - mecz: Atalanta BC - Genoa CFC",
+"20:00|Piłka nożna: Liga niemiecka - mecz: 1. FC Köln - RB Lipsk",
+"22:00|Piłka nożna: Liga francuska - mecz: Angers SCO - RC Strasbourg",
+"02:00|Piłka nożna: Liga portugalska - mecz: FC Porto - Estrela Amadora",
+"04:00|Piłka nożna: Liga francuska - mecz: AJ Auxerre - Toulouse FC"
+],
+"e4": [
+"06:00|Piłka nożna: Liga francuska - mecz: AJ Auxerre - Toulouse FC",
+"08:00|Piłka nożna: Liga włoska - mecz: US Lecce - US Sassuolo Calcio",
+"10:00|Piłka nożna: Liga portugalska - mecz: Gil Vicente FC - Sporting CP",
+"14:00|Piłka nożna: Liga niemiecka - mecz: 1. FC Köln - RB Lipsk",
+"16:00|Piłka nożna: Liga francuska - mecz: Stade Rennais FC - AS Monaco",
+"20:00|Piłka nożna: Liga portugalska - mecz: SL Benfica - SC Braga",
+"22:00|Piłka nożna: Liga włoska - mecz: Como 1907 - Bologna FC",
+"00:00|Piłka nożna: Liga niemiecka - mecz: Werder Brema - Bayer 04 Leverkusen",
+"04:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio"
+],
+"es1": [],
+"es2": [],
+"es3": [
+"09:00|Koszykówka mężczyzn: NBA - mecz: Cleveland Cavaliers - San Antonio Spurs",
+"10:30|Koszykówka mężczyzn: NBA - mecz: Portland Trail Blazers - Denver Nuggets",
+"15:00|Koszykówka mężczyzn: NBA - mecz: Cleveland Cavaliers - San Antonio Spurs",
+"16:30|Koszykówka mężczyzn: NBA - mecz: Portland Trail Blazers - Denver Nuggets",
+"21:00|Koszykówka mężczyzn: NBA - mecz: Cleveland Cavaliers - San Antonio Spurs",
+"22:30|Koszykówka mężczyzn: NBA - mecz: Portland Trail Blazers - Denver Nuggets"
+],
+"es4": [
+"12:00|Koszykówka mężczyzn: NBA - mecz: Cleveland Cavaliers - San Antonio Spurs",
+"13:30|Koszykówka mężczyzn: NBA - mecz: Portland Trail Blazers - Denver Nuggets",
+"18:00|Koszykówka mężczyzn: NBA - mecz: Cleveland Cavaliers - San Antonio Spurs",
+"19:30|Koszykówka mężczyzn: NBA - mecz: Portland Trail Blazers - Denver Nuggets"
+],
+"skl": [
+"06:00|Koszykówka mężczyzn: Liga hiszpańska - mecz: Surne Bilbao Basket - Kids&Us Manresa",
+"08:40|Koszykówka mężczyzn: Liga hiszpańska - mecz: Barca - Leyma Coruna",
+"11:20|Koszykówka mężczyzn: Liga hiszpańska - mecz: FIATC Girona - UCAM Murcia"
+]
+},
+"2026-12-17": {
+"cps1": [
+"06:00|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Wisła Kraków",
+"09:00|Piłka nożna: Liga hiszpańska - mecz: Atletico Madryt - Valencia CF",
+"11:20|Piłka nożna: PKO BP Ekstraklasa - mecz: Jagiellonia Białystok - Pogoń Szczecin",
+"15:40|Piłka nożna: Liga hiszpańska - mecz: Real Madryt CF - CA Osasuna",
+"02:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Lech Poznań"
+],
+"cps2": [],
+"cpp": [],
+"cps3": [
+"06:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Korona Kielce - Jagiellonia Białystok",
+"09:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Jagiellonia Białystok - Pogoń Szczecin",
+"12:30|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Wisła Kraków",
+"19:55|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Lech Poznań",
+"03:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Lech Poznań"
+],
+"cps4": [
+"06:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Jagiellonia Białystok - Pogoń Szczecin",
+"11:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Wieczysta Kraków - Radomiak Radom",
+"13:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Motor Lublin - Widzew Łódź",
+"16:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Jagiellonia Białystok - Pogoń Szczecin",
+"22:15|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Lech Poznań",
+"01:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Jagiellonia Białystok - Pogoń Szczecin"
+],
+"cpe1": [
+"06:00|Piłka nożna: Liga angielska - mecz: Hull City AFC - Tottenham Hotspur FC",
+"08:20|Piłka nożna: Liga angielska - mecz: AFC Bournemouth - Hull City AFC",
+"12:15|Piłka nożna: Liga angielska - mecz: Crystal Palace FC - Manchester United FC",
+"14:30|Piłka nożna: Liga angielska - mecz: Liverpool FC - Leeds United FC",
+"16:50|Piłka nożna: Liga angielska - mecz: Coventry City FC - Aston Villa FC",
+"20:30|Piłka nożna: Liga angielska - mecz: Arsenal FC - AFC Bournemouth"
+],
+"cpe2": [
+"07:40|Piłka nożna: Liga Mistrzów UEFA - mecz: Viking FK - Feyenoord Rotterdam",
+"10:05|Piłka nożna: Liga Mistrzów UEFA - mecz: VfB Stuttgart - Lille OSC",
+"12:30|Piłka nożna: Liga Mistrzów UEFA - mecz: Villarreal CF - Sabah FK",
+"14:55|Piłka nożna: Liga Mistrzów UEFA - mecz: SK Slovan Bratysława - Szachtar Donieck",
+"18:20|Piłka nożna: Liga angielska - mecz: Crystal Palace FC - Manchester United FC",
+"20:35|Piłka nożna: Liga angielska - mecz: Manchester City FC - Chelsea FC",
+"01:05|Piłka nożna: Liga Mistrzów UEFA - mecz: RC Lens - FK Bodo/Glimt",
+"03:35|Piłka nożna: Liga Mistrzów UEFA - mecz: Manchester United FC - RB Lipsk"
+],
+"cpe3": [],
+"cpe4": [],
+"cpe5": [],
+"cpe6": [],
+"cpe7": [],
+"ps1": [
+"06:00|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Aluron CMC Warta Zawiercie - Ziraat Bankkart",
+"08:30|Siatkówka kobiet: Liga Mistrzyń - mecz: KS DevelopRes Rzeszów - Prosecco Doc A.Carraro Imoco Conegliano",
+"11:00|Siatkówka kobiet: Liga Mistrzyń - mecz: VfB Suhl Thüringen - PGE Budowlani Łódź",
+"13:30|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Aluron CMC Warta Zawiercie - Ziraat Bankkart",
+"16:50|Siatkówka kobiet: Liga Mistrzyń - mecz: VakifBank SK - UNI Opole",
+"19:20|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Aluron CMC Warta Zawiercie - Volei Renata Campinas",
+"23:00|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Aluron CMC Warta Zawiercie - Volei Renata Campinas",
+"01:00|Siatkówka mężczyzn: TAURON Liga - mecz: Energa Indykpol AZS Olsztyn - Podziemia Kredowe ChKS Chełm",
+"03:00|Siatkówka kobiet: Liga Mistrzyń - mecz: VakifBank SK - UNI Opole"
+],
+"ps2": [
+"08:30|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Volei Renata Campinas - Foolad Sirjan Iranian",
+"15:50|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Ziraat Bankkart - Foolad Sirjan Iranian",
+"20:20|Siatkówka mężczyzn: TAURON Liga - mecz: Energa Indykpol AZS Olsztyn - Podziemia Kredowe ChKS Chełm"
+],
+"pse1": [
+"20:50|Piłka nożna: Liga Konferencji UEFA - mecz: AFC Ajax Amsterdam - Getafe CF"
+],
+"pse2": [
+"16:50|Siatkówka kobiet: Liga Mistrzyń - mecz: VakifBank SK - UNI Opole",
+"20:50|Piłka nożna: Liga Konferencji UEFA - mecz: AS Monaco - Lincoln Red Imps FC"
+],
+"pse3": [
+"20:50|Piłka nożna: Liga Konferencji UEFA - mecz: FC Lugano - Sint-Truidense VV"
+],
+"pse4": [
+"07:00|Koszykówka mężczyzn: EuroCup - mecz: Napoli Basketball - WKS Śląsk Wrocław",
+"11:00|Koszykówka mężczyzn: EuroCup - mecz: Turk Telekom Ankara - Umana Reyer Wenecja",
+"15:00|Koszykówka mężczyzn: Euroliga - mecz: Kosner Baskonia Vitoria-Gasteiz - Barca",
+"20:50|Piłka nożna: Liga Konferencji UEFA - mecz: FC Twente - Kairat Ałmaty"
+],
+"psp1": [
+"20:50|Piłka nożna: Liga Konferencji UEFA - mecz: Atalanta BC - Mjällby AIF"
+],
+"psp2": [],
+"tvps": [
+"06:05|Piłka nożna: Puchar Ligi Angielskiej - mecz ćwierćfinałowy: Liverpool FC - AFC Bournemouth",
+"10:00|Koszykówka mężczyzn: Puchar Europy FIBA - mecz: Dziki Warszawa - Fitness First Würzburg Baskets",
+"14:50|Piłka nożna kobiet: Liga Mistrzyń UEFA - mecz: FC Bayern Monachium - FC Barcelona",
+"19:55|Piłka nożna: Puchar Portugalii - mecz 1/8 finału: UD Leiria - FC Porto",
+"21:55|Piłka nożna: Puchar Portugalii - mecz 1/8 finału: SL Benfica - CD Tondela"
+],
+"e1": [
+"07:00|Piłka nożna: Liga niemiecka - mecz: Borussia Dortmund - FC Augsburg",
+"09:00|Piłka nożna: Liga włoska - mecz: SSC Napoli - AC Milan",
+"12:00|Piłka nożna: Puchar Hiszpanii - mecz 1/16 finału: Real Saragossa - FC Barcelona",
+"16:00|Piłka nożna: Puchar Hiszpanii - mecz 1/16 finału: Arosa SC - Atletico Madryt",
+"20:55|Piłka nożna: Puchar Hiszpanii - mecz 1/16 finału: Real Ávila CF - Real Madryt CF",
+"02:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio"
+],
+"e2": [
+"06:00|Piłka nożna: Liga niemiecka - mecz: 1. FSV Mainz 05 - SC Freiburg",
+"10:00|Piłka nożna: Puchar Hiszpanii - mecz 1/16 finału: Zamora CF - Real Betis Balompie",
+"12:00|Piłka nożna: Liga niemiecka - mecz: TSG 1899 Hoffenheim - FC Bayern Monachium",
+"14:00|Piłka nożna: Liga włoska - mecz: SSC Napoli - AC Milan",
+"16:00|Piłka nożna: Liga niemiecka - mecz: Borussia Dortmund - FC Augsburg",
+"20:55|Piłka nożna: Puchar Hiszpanii - mecz 1/16 finału: Granada CF - Athletic Club",
+"00:15|Piłka nożna: Puchar Hiszpanii - mecz 1/16 finału: Real Saragossa - FC Barcelona",
+"04:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio"
+],
+"e3": [
+"06:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio",
+"08:00|Piłka nożna: Liga portugalska - mecz: Gil Vicente FC - Sporting CP",
+"12:00|Piłka nożna: Liga włoska - mecz: Parma Calcio 1913 - ACF Fiorentina",
+"14:00|Piłka nożna: Liga francuska - mecz: Stade Rennais FC - AS Monaco",
+"18:00|Piłka nożna: Liga włoska - mecz: US Lecce - US Sassuolo Calcio",
+"20:00|Piłka nożna: Liga niemiecka - mecz: Werder Brema - Bayer 04 Leverkusen",
+"22:00|Piłka nożna: Liga francuska - mecz: FC Lorient - Lille OSC",
+"02:00|Piłka nożna: Liga portugalska - mecz: SL Benfica - SC Braga",
+"04:00|Piłka nożna: Liga francuska - mecz: Angers SCO - RC Strasbourg"
+],
+"e4": [
+"06:00|Piłka nożna: Liga francuska - mecz: Angers SCO - RC Strasbourg",
+"08:00|Piłka nożna: Liga włoska - mecz: Atalanta BC - Genoa CFC",
+"10:00|Piłka nożna: Liga portugalska - mecz: FC Porto - Estrela Amadora",
+"14:00|Piłka nożna: Liga niemiecka - mecz: Hamburger SV - FC Schalke 04",
+"16:00|Piłka nożna: Liga francuska - mecz: AJ Auxerre - Toulouse FC",
+"20:00|Piłka nożna: Liga portugalska - mecz: Gil Vicente FC - Sporting CP",
+"22:00|Piłka nożna: Liga włoska - mecz: US Lecce - US Sassuolo Calcio",
+"00:00|Piłka nożna: Liga niemiecka - mecz: 1. FC Köln - RB Lipsk",
+"04:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio"
+],
+"es1": [],
+"es2": [],
+"es3": [],
+"es4": [],
+"skl": [
+"06:00|Koszykówka mężczyzn: Liga hiszpańska - mecz: Surne Bilbao Basket - Kids&Us Manresa",
+"08:40|Koszykówka mężczyzn: Liga hiszpańska - mecz: Barca - Leyma Coruna",
+"11:20|Koszykówka mężczyzn: Liga hiszpańska - mecz: FIATC Girona - UCAM Murcia"
+]
+},
+"2026-12-18": {
+"cps1": [
+"09:00|Piłka nożna: Liga hiszpańska - mecz: Real Betis Balompie - Racing Santander",
+"11:20|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Lech Poznań",
+"15:40|Piłka nożna: Liga hiszpańska - mecz: Athletic Club - Real Madryt CF",
+"02:45|Piłka nożna: PKO BP Ekstraklasa - mecz: Śląsk Wrocław - Górnik Zabrze"
+],
+"cps2": [
+"01:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Śląsk Wrocław - Górnik Zabrze"
+],
+"cps3": [
+"09:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Lech Poznań",
+"12:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Jagiellonia Białystok - Pogoń Szczecin",
+"17:55|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Lech Poznań",
+"20:25|Piłka nożna: PKO BP Ekstraklasa - mecz: Jagiellonia Białystok - Pogoń Szczecin",
+"23:15|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Lech Poznań",
+"02:15|Piłka nożna: PKO BP Ekstraklasa - mecz: Jagiellonia Białystok - Pogoń Szczecin"
+],
+"cps4": [
+"06:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Lech Poznań",
+"09:00|Piłka nożna: PKO BP Ekstraklasa - mecz: Jagiellonia Białystok - Pogoń Szczecin",
+"13:45|Piłka nożna: PKO BP Ekstraklasa - mecz: Wisła Płock - Lech Poznań",
+"16:15|Piłka nożna: PKO BP Ekstraklasa - mecz: Jagiellonia Białystok - Pogoń Szczecin",
+"20:30|Piłka nożna: PKO BP Ekstraklasa - mecz: Legia Warszawa - Pogoń Szczecin",
+"23:30|Piłka nożna: PKO BP Ekstraklasa - mecz: GKS Katowice - Wisła Kraków"
+],
+"cpp": [],
+"cpe1": [
+"06:00|Piłka nożna: Liga Mistrzów UEFA - mecz: Arsenal FC - Real Madryt CF",
+"08:25|Piłka nożna: Liga Mistrzów UEFA - mecz: FC Barcelona - Manchester City FC",
+"10:50|Piłka nożna: Liga Mistrzów UEFA - mecz: Borussia Dortmund - Inter Mediolan",
+"13:15|Piłka nożna: Liga Mistrzów UEFA - mecz: SSC Napoli - Club Brugge KV",
+"17:10|Piłka nożna: Liga Mistrzów UEFA - mecz: PSV Eindhoven - Atletico Madryt"
+],
+"cpe2": [
+"07:50|Piłka nożna: Liga Mistrzów UEFA - mecz: Real Betis Balompie - Como 1907",
+"10:15|Piłka nożna: Liga Mistrzów UEFA - mecz: SK Slovan Bratysława - Szachtar Donieck",
+"12:40|Piłka nożna: Liga Mistrzów UEFA - mecz: Aston Villa FC - Paris Saint-Germain",
+"15:00|Piłka nożna: Liga Mistrzów UEFA - mecz: FC Bayern Monachium - SK Slavia Praga",
+"17:25|Piłka nożna: Liga angielska - mecz: Arsenal FC - AFC Bournemouth",
+"19:40|Piłka nożna: Liga angielska - mecz: Sunderland AFC - Nottingham Forest FC",
+"21:55|Piłka nożna: Liga angielska - mecz: Crystal Palace FC - Manchester United FC",
+"01:55|Piłka nożna: Liga Mistrzów UEFA - mecz: FC Barcelona - Manchester City FC"
+],
+"cpe3": [],
+"cpe4": [],
+"cpe5": [],
+"cpe6": [],
+"cpe7": [],
+"pse1": [],
+"pse3": [],
+"ps1": [
+"06:00|Siatkówka kobiet: Liga Mistrzyń - mecz: KS DevelopRes Rzeszów - Prosecco Doc A.Carraro Imoco Conegliano",
+"08:30|Siatkówka kobiet: Liga Mistrzyń - mecz: VakifBank SK - UNI Opole",
+"11:00|Siatkówka mężczyzn: TAURON Liga - mecz: Energa Indykpol AZS Olsztyn - Podziemia Kredowe ChKS Chełm",
+"13:30|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Aluron CMC Warta Zawiercie - Volei Renata Campinas",
+"17:20|Siatkówka mężczyzn: TAURON Liga - mecz: Stilon Gorzów - Ślepsk Malow Suwałki",
+"20:20|Siatkówka kobiet: TAURON Liga Kobiet - mecz: MOYA Radomka Radom - Sokół & Hagric Mogilno",
+"23:00|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Aluron CMC Warta Zawiercie - Foolad Sirjan Iranian",
+"01:00|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Aluron CMC Warta Zawiercie - Ziraat Bankkart",
+"03:00|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Aluron CMC Warta Zawiercie - Volei Renata Campinas"
+],
+"ps2": [
+"06:00|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Sir Sicoma Monini Perugia - Jakarta Bhayangkara Presisi",
+"08:30|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Ziraat Bankkart - Foolad Sirjan Iranian",
+"11:00|Siatkówka mężczyzn: Klubowe mistrzostwa świata - mecz: Aluron CMC Warta Zawiercie - Volei Renata Campinas",
+"20:10|Koszykówka mężczyzn: PGE Basket Liga - mecz: PGE Start Lublin - Zastal Zielona Góra"
+],
+"pse2": [
+"17:20|Siatkówka mężczyzn: TAURON Liga - mecz: Stilon Gorzów - Ślepsk Malow Suwałki",
+"20:20|Siatkówka kobiet: TAURON Liga Kobiet - mecz: MOYA Radomka Radom - Sokół & Hagric Mogilno"
+],
+"pse4": [
+"11:00|Koszykówka mężczyzn: Euroliga - mecz: Anadolu Efes Stambuł - Partizan Mozzart Bet Belgrad",
+"15:00|Koszykówka mężczyzn: EuroCup - mecz: Napoli Basketball - WKS Śląsk Wrocław",
+"17:55|Koszykówka mężczyzn: PGE Basket Liga - mecz: Tasomix Rosiek Stal Ostrów Wielkopolski - Enea Łaciate Astoria Bydgoszcz",
+"20:10|Koszykówka mężczyzn: PGE Basket Liga - mecz: PGE Start Lublin - Zastal Zielona Góra"
+],
+"psp1": [
+"08:30|Piłka nożna: Liga Konferencji UEFA - mecz: Atalanta BC - Mjällby AIF"
+],
+"psp2": [],
+"tvps": [
+"06:10|Piłka nożna: Puchar Portugalii - mecz 1/8 finału: UD Leiria - FC Porto",
+"10:00|Koszykówka mężczyzn: Liga Mistrzów - mecz: Legia Warszawa - KK Cibona Zagrzeb",
+"11:50|Piłka nożna kobiet: Liga Mistrzyń UEFA - mecz: FC Bayern Monachium - FC Barcelona",
+"17:40|Piłka ręczna kobiet: Mistrzostwa Europy 2026 - mecz półfinałowy",
+"20:20|Piłka ręczna kobiet: Mistrzostwa Europy 2026 - mecz półfinałowy",
+"02:00|Koszykówka mężczyzn: NBA - mecz: Minnesota Timberwolves - Los Angeles Lakers"
+],
+"e1": [
+"07:00|Piłka nożna: Liga niemiecka - mecz: TSG 1899 Hoffenheim - FC Bayern Monachium",
+"09:00|Piłka nożna: Liga włoska - mecz: SS Lazio - AS Roma",
+"12:00|Piłka nożna: Puchar Hiszpanii - mecz 1/16 finału: Granada CF - Athletic Club",
+"16:00|Piłka nożna: Puchar Hiszpanii - mecz 1/16 finału: Real Ávila CF - Real Madryt CF",
+"18:25|Piłka nożna: Liga włoska - mecz: Frosinone Calcio - SS Lazio",
+"20:40|Piłka nożna: Liga włoska - mecz: US Lecce - Inter Mediolan",
+"02:00|Piłka nożna: Liga włoska - mecz: Frosinone Calcio - SS Lazio"
+],
+"e2": [
+"06:00|Piłka nożna: Liga niemiecka - mecz: Borussia Dortmund - FC Augsburg",
+"10:00|Piłka nożna: Puchar Hiszpanii - mecz 1/16 finału: Real Saragossa - FC Barcelona",
+"12:00|Piłka nożna: Liga niemiecka - mecz: 1. FSV Mainz 05 - SC Freiburg",
+"14:00|Piłka nożna: Liga włoska - mecz: Juventus FC - AC Monza",
+"16:00|Piłka nożna: Liga niemiecka - mecz: TSG 1899 Hoffenheim - FC Bayern Monachium",
+"20:20|Piłka nożna: Liga niemiecka - mecz: FC Bayern Monachium - Werder Brema",
+"00:00|Piłka nożna: Puchar Hiszpanii - mecz 1/16 finału: Real Ávila CF - Real Madryt CF",
+"04:00|Piłka nożna: Liga włoska - mecz: US Lecce - Inter Mediolan"
+],
+"e3": [
+"06:00|Piłka nożna: Liga włoska - mecz: Udinese Calcio - Frosinone Calcio",
+"08:00|Piłka nożna: Liga portugalska - mecz: FC Porto - Estrela Amadora",
+"12:00|Piłka nożna: Liga włoska - mecz: Cagliari Calcio - Venezia FC",
+"14:00|Piłka nożna: Puchar Hiszpanii - mecz 1/16 finału: Arosa SC - Atletico Madryt",
+"18:25|Piłka nożna: 2. liga niemiecka - mecz: 1. FC Nürnberg - VfL Osnabrück",
+"22:00|Piłka nożna: Liga francuska - mecz: Stade Rennais FC - AS Monaco",
+"02:00|Piłka nożna: Liga portugalska - mecz: Gil Vicente FC - Sporting CP",
+"04:00|Piłka nożna: Liga francuska - mecz: FC Lorient - Lille OSC"
+],
+"e4": [
+"06:00|Piłka nożna: Liga francuska - mecz: FC Lorient - Lille OSC",
+"08:00|Piłka nożna: Liga włoska - mecz: Parma Calcio 1913 - ACF Fiorentina",
+"10:00|Piłka nożna: Liga portugalska - mecz: SL Benfica - SC Braga",
+"14:00|Piłka nożna: Liga niemiecka - mecz: Borussia Mönchengladbach - Eintracht Frankfurt",
+"16:00|Piłka nożna: Liga francuska - mecz: Angers SCO - RC Strasbourg",
+"18:25|Piłka nożna: 2. liga niemiecka - mecz: FC Energie Cottbus - Holstein Kiel",
+"22:00|Piłka nożna: Liga włoska - mecz: Frosinone Calcio - SS Lazio",
+"00:00|Piłka nożna: Liga niemiecka - mecz: FC Bayern Monachium - Werder Brema",
+"04:00|Piłka nożna: Liga włoska - mecz: US Lecce - Inter Mediolan"
+],
+"es2": [
+"17:35|Piłka ręczna kobiet: Mistrzostwa Europy 2026 - mecz półfinałowy",
+"20:20|Piłka ręczna kobiet: Mistrzostwa Europy 2026 - mecz półfinałowy"
+],
+"es1": [],
+"es3": [],
+"es4": [],
+"skl": [
+"06:00|Koszykówka mężczyzn: Liga hiszpańska - mecz: Surne Bilbao Basket - Kids&Us Manresa",
+"08:50|Koszykówka mężczyzn: Liga hiszpańska - mecz: Barca - Leyma Coruna",
+"11:40|Koszykówka mężczyzn: Liga hiszpańska - mecz: Unicaja Malaga - La Laguna Tenerife",
+"13:30|Koszykówka mężczyzn: Liga hiszpańska - mecz: UCAM Murcia - Barca",
+"15:45|Koszykówka mężczyzn: Liga hiszpańska - mecz: Barca - Valencia Basket",
+"17:40|Koszykówka mężczyzn: Liga hiszpańska - mecz: Joventut Badalona - Barca",
+"19:50|Koszykówka mężczyzn: Liga hiszpańska - mecz: Rio Breogan - FIATC Girona"
+]
+}
+}
+}

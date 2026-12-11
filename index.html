@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mecze w TV</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg">
+<meta name="theme-color" content="#0d3f2f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+/* VOICE everyday tool, a sports desk's daily listings
+   IDEA the "sport w TV" column of a sports daily: big hanging kick-off times, channel in the margin
+   PICTURE the schedule itself, under a pitch-green band carrying the date and per-discipline tallies
+   COLOUR pitch green #0d3f2f band, white paper, ink #13201b, coral #ff5a36 for first airings
+   TYPE Barlow Condensed 700 for times and titles + Barlow for text
+   LAYOUT band with title, dates and tallies; filter row; list. Phone: same order, filters wrap */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1511);--ink:light-dark(#13201b,#e8efe9);--mut:light-dark(#5b6b64,#9fb0a7);--line:light-dark(#e3e9e5,#1f2e27);--band:light-dark(#0d3f2f,#0a2b20);--bandink:#f2f7f3;--acc:#ff5a36;--chip:light-dark(#f1f5f2,#14231c);--fb:#2f9e5b;--bk:#e07a1f;--vb:#2f7fd6;--hb:#a54ad1;--sp:#d8432f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+.band{background:var(--band);color:var(--bandink);padding:clamp(22px,3.5vw,44px) max(5vw,16px) 22px}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font:700 clamp(34px,5vw,50px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0 0 4px}
+.sub{color:color-mix(in srgb,var(--bandink) 75%,transparent);margin:0 0 18px;max-width:62ch}
+.dates{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.dates button{font:600 17px Barlow,sans-serif;min-height:44px;padding:6px 16px;border-radius:999px;border:1px solid color-mix(in srgb,var(--bandink) 35%,transparent);background:transparent;color:var(--bandink);cursor:pointer}
+.dates button[aria-pressed=true]{background:var(--bandink);color:var(--band);border-color:var(--bandink)}
+.dates input{font:16px Barlow,sans-serif;min-height:44px;padding:6px 10px;border-radius:10px;border:1px solid color-mix(in srgb,var(--bandink) 35%,transparent);background:transparent;color:var(--bandink);color-scheme:dark}
+.tally{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:10px}
+.tally button{all:unset;cursor:pointer;display:grid;gap:2px;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--bandink) 8%,transparent);border:2px solid transparent}
+.tally button[aria-pressed=false]{opacity:.45}
+.tally button:focus-visible,.dates button:focus-visible,.f button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.tally b{font:700 clamp(30px,4vw,40px)/1 "Barlow Condensed",sans-serif}
+.tally span{display:flex;align-items:center;gap:8px;font-weight:500}
+.dot{width:12px;height:12px;border-radius:50%;flex:none}
+.f{padding:16px max(5vw,16px);border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:2}
+.f .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.f button{font:500 15px Barlow,sans-serif;min-height:44px;padding:6px 14px;border-radius:10px;border:1px solid var(--line);background:var(--chip);color:var(--ink);cursor:pointer}
+.f button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.f input[type=search]{font:16px Barlow,sans-serif;min-height:44px;padding:6px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);flex:1 1 200px}
+.sep{width:1px;height:28px;background:var(--line)}
+main{padding:8px max(5vw,16px) 40px}
+.hour{font:700 15px "Barlow Condensed",sans-serif;color:var(--mut);padding:18px 0 4px;border-bottom:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:4.2em minmax(0,1fr) auto;gap:6px 16px;padding:12px 0;border-bottom:1px solid var(--line);align-items:start}
+.t{font:700 30px/1 "Barlow Condensed",sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}
+.t small{display:block;font:500 13px Barlow,sans-serif;color:var(--mut);margin-top:4px}
+.m{font:700 21px/1.15 "Barlow Condensed",sans-serif}
+.c{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;color:var(--mut);font-size:15px;margin-top:3px}
+.tag{font-size:13px;font-weight:600;padding:2px 8px;border-radius:6px;white-space:nowrap}
+.live{background:var(--acc);color:#fff}
+.rep{background:var(--chip);color:var(--mut)}
+.ch{justify-self:end;text-align:right;font-weight:600;white-space:nowrap}
+.ch small{display:block;font-weight:500;color:var(--mut);font-size:13px}
+.empty{padding:40px 0;color:var(--mut);font-size:18px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:14px 0 0;color:var(--mut)}
+.bar button{font:600 15px Barlow,sans-serif;min-height:44px;padding:6px 16px;border-radius:10px;border:0;background:var(--band);color:var(--bandink);cursor:pointer}
+details{margin-top:28px;border-top:1px solid var(--line);padding-top:14px}
+summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.cov{display:grid;grid-template-columns:repeat(auto-fill,minmax(15em,1fr));gap:4px 18px;font-size:15px;margin:10px 0}
+.cov .no{color:var(--acc)}
+.note{color:var(--mut);font-size:15px;max-width:75ch}
+@media(max-width:600px){.row{grid-template-columns:3.6em minmax(0,1fr)}.ch{grid-column:2;justify-self:start;text-align:left}.ch small{display:inline;margin-left:6px}.t{font-size:26px}.sep{display:none}}
+.fav{border-bottom:1px solid var(--line);padding:18px 0 14px}
+.fav h2{font:700 24px/1.1 "Barlow Condensed",sans-serif;margin:0 0 4px}
+.fav p{margin:0 0 10px;color:var(--mut);font-size:15px;max-width:70ch}
+.favadd{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.favadd input{font:16px Barlow,sans-serif;min-height:44px;padding:6px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);flex:1 1 220px;max-width:420px}
+.favadd button,.chips button,.remind{font:600 15px Barlow,sans-serif;min-height:44px;padding:6px 14px;border-radius:10px;border:0;background:var(--band);color:var(--bandink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chips button{background:var(--chip);color:var(--ink);border:1px solid var(--line);gap:8px}
+.chips button span{color:var(--mut);font-size:18px;line-height:1}
+.favlist .row{grid-template-columns:7.5em minmax(0,1fr) auto}
+.favlist .t{font-size:22px}
+.remind{min-height:38px;font-size:14px;margin-top:6px;background:var(--acc);color:#fff}
+.row.mine{box-shadow:inset 4px 0 0 var(--acc);padding-left:12px}
+@media(max-width:600px){.favlist .row{grid-template-columns:5.6em minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>Mecze w TV</h1>
+  <p class="sub">Piłka nożna, koszykówka, siatkówka, piłka ręczna i żużel na kanałach Canal+, Polsat Sport, Eleven Sports, Eurosport, Sportklub i TVP Sport, na najbliższy tydzień. Dzień telewizyjny trwa od 6:00 do 6:00.</p>
+  <div class="dates" id="dates"></div>
+  <div class="tally" id="tally"></div>
+</div></header>
+<nav class="f" aria-label="Filtry"><div class="wrap" id="filters">
+  <button id="fTop" aria-pressed="true">Tylko czołowe ligi</button>
+  <button id="fRep" aria-pressed="false">Tylko na żywo</button>
+  <span class="sep"></span>
+  <span id="groups"></span>
+  <input type="search" id="q" placeholder="Szukaj drużyny lub ligi" aria-label="Szukaj">
+</div></nav>
+<main><div class="wrap">
+  <section class="fav" aria-labelledby="favh">
+    <h2 id="favh">Moje drużyny</h2>
+    <p>Dodaj swoje drużyny, a pokażę ich najbliższe mecze na żywo. Przycisk „Przypomnij” dodaje mecz do Twojego Kalendarza Google, który przypomni Ci o nim powiadomieniem na telefonie. Lista drużyn zapisuje się tylko w Twojej przeglądarce.</p>
+    <form class="favadd" id="favform"><input id="favin" list="teamlist" placeholder="np. Legia, Real Madryt, Sparta Wrocław" aria-label="Nazwa drużyny" autocomplete="off"><button type="submit">Dodaj</button></form>
+    <datalist id="teamlist"></datalist>
+    <div class="chips" id="chips"></div>
+    <div class="favlist" id="favlist"></div>
+  </section>
+  <div id="list"></div>
+  <div class="bar"><span id="count"></span><button id="copy">Kopiuj listę jako tekst</button></div>
+  <details>
+    <summary>Źródło danych i pokrycie kanałów</summary>
+    <p class="note"><span id="upd"></span> Dane: program TV z filmweb.pl/program-tv, odświeżany codziennie rano na kolejne 7 dni. Program TV nie mówi wprost, co jest na żywo. Etykieta „Na żywo” to szacunek: pierwsze pokazanie meczu w zebranych danych, nie wcześniej niż o 11:00 (w nocy tylko NBA). Mecz rozegrany dzień wcześniej i pokazany po raz pierwszy po południu też ją dostanie, więc traktuj ją jako wskazówkę. Godziny po północy należą do nocy po wybranym dniu.</p>
+    <div class="cov" id="cov"></div>
+  </details>
+</div></main>
+
+<script>
+{
+fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(start).catch(()=>{document.getElementById('list').innerHTML='<p class="empty">Nie udało się wczytać programu. Odśwież stronę.</p>';});
+function start(D){
+const SPORTS = [
+  {k:'fb', n:'Piłka nożna', re:/^Piłka nożna/},
+  {k:'bk', n:'Koszykówka', re:/^Koszykówka/},
+  {k:'vb', n:'Siatkówka', re:/^Siatkówka/},
+  {k:'hb', n:'Piłka ręczna', re:/^Piłka ręczna/},
+  {k:'sp', n:'Żużel', re:/^Żużel/}
+];
+// Czołowe rozgrywki: dopisz tu kolejne ligi, żeby trafiały do widoku domyślnego.
+const TOP = {
+  fb:/Ekstraklasa|Liga (angielska|hiszpańska|włoska|niemiecka|francuska|holenderska|portugalska)|Premier League|LaLiga|Serie A|Bundesliga|Ligue 1|Liga Mistrz|Liga Europy|Liga Konferencji|Mistrzostw|Liga Narodów|Eliminacje/i,
+  bk:/NBA|Euroliga|EuroCup|PGE Basket Liga|Liga (hiszpańska|włoska)/i,
+  vb:/TAURON Liga|PlusLiga|Liga Mistrz|Mistrzostw|Liga Narodów|Superlega/i,
+  hb:/Superliga|Liga Mistrz|Liga Europejska|Mistrzostw/i,
+  sp:/Ekstraliga|Grand Prix|Speedway|Mistrzostw|Puchar Świata|Speed of Nations/i
+};
+const CH = Object.fromEntries(D.channels.map(([id,name,group])=>[id,{id,name,group}]));
+const GROUPS = [...new Set(D.channels.map(c=>c[2]))];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const toMin = t => { const [h,m] = t.split(':').map(Number); return h*60+m; };
+
+function parse(day){
+  const out = [];
+  for (const [cid, lines] of Object.entries(D.days[day] || {})){
+    let prev = -1, night = false;
+    for (const line of lines){
+      const [time, title] = line.split('|');
+      const mn = toMin(time);
+      if ((prev >= 0 && mn < prev) || mn < 300) night = true;
+      prev = mn;
+      const sp = SPORTS.find(s => s.re.test(title));
+      if (!sp || (sp.k!=='sp' && !/mecz|multi/i.test(title))) continue;
+      const i = title.indexOf(': ');
+      const head = title.slice(0, i), rest = title.slice(i+2);
+      let comp = rest.split(' - ')[0];
+      const j = rest.lastIndexOf(': ');
+      let teams = j >= 0 ? rest.slice(j+2) : rest.replace(comp+' - ','');
+      if (/^multi/i.test(teams)) teams = 'Multiliga: kilka meczów naraz';
+      if (sp.k==='sp' && j < 0){ teams = rest; comp = /Grand Prix/.test(rest) ? 'Speedway Grand Prix' : comp; }
+      const stage = j >= 0 ? rest.slice(comp.length+3, j).replace(/^mecz\s*/,'') : '';
+      out.push({day, cid, time, mn, night, sort: (night?1440:0)+mn, sport: sp.k, comp, teams, stage,
+        women: /kobiet/.test(head), top: TOP[sp.k].test(comp) && !/^\d\. ?liga/i.test(comp), key: sp.k+'|'+teams.toLowerCase()});
+    }
+  }
+  return out;
+}
+const DAYS = Object.keys(D.days).sort();
+const ALL = DAYS.flatMap(parse);
+const first = {};
+for (const e of [...ALL].sort((a,b)=>a.day.localeCompare(b.day)||a.sort-b.sort)) if (!first[e.key]) first[e.key] = e;
+// Szacunek transmisji na żywo: pierwsza emisja w danych, nie rano (5:00-10:59), w nocy tylko NBA.
+const liveOk = e => (e.night ? /NBA/.test(e.comp) : e.mn >= 660) && !(e.sport==='sp' && (+e.day.slice(5,7) < 4 || +e.day.slice(5,7) > 10));
+// Ta sama transmisja na kilku kanałach naraz (do 30 min różnicy) też liczy się jako na żywo; żużel poza sezonem (XI-III) to powtórki.
+ALL.forEach(e => { const f = first[e.key]; e.firstAir = liveOk(f) && f.day === e.day && Math.abs(e.sort - f.sort) <= 30; });
+
+const pad = n => String(n).padStart(2,'0');
+const now = new Date(); now.setHours(now.getHours()-6);
+const todayStr = now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate());
+const S = {day: DAYS.includes(todayStr) ? todayStr : DAYS[0], sports: new Set(SPORTS.map(s=>s.k)), groups: new Set(GROUPS), top:true, hideRep:false, q:''};
+try { const sv = JSON.parse(localStorage.getItem('meczeTv')||'{}'); if (sv.groups) S.groups = new Set(sv.groups.filter(g=>GROUPS.includes(g))); if ('top' in sv) S.top = sv.top; if ('hideRep' in sv) S.hideRep = sv.hideRep; } catch(e){}
+let FAV = []; try { FAV = JSON.parse(localStorage.getItem('meczeTvFav')||'[]').filter(x=>typeof x==='string'); } catch(e){}
+const saveFav = () => { try { localStorage.setItem('meczeTvFav', JSON.stringify(FAV)); } catch(e){} };
+const norm = s => s.toLowerCase().replace(/ł/g,'l').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();
+const isMine = e => FAV.some(f => norm(e.teams).includes(norm(f)));
+const save = () => { try { localStorage.setItem('meczeTv', JSON.stringify({groups:[...S.groups], top:S.top, hideRep:S.hideRep})); } catch(e){} };
+
+const dateLabel = (d, short) => { const [y,m,dd] = d.split('-').map(Number); const dt = new Date(y,m-1,dd);
+  return short ? dt.toLocaleDateString('pl-PL',{day:'numeric',month:'numeric'}) : dt.toLocaleDateString('pl-PL',{weekday:'long',day:'numeric',month:'long'}); };
+const dayChip = d => { const [y,m,dd] = d.split('-').map(Number); const dt = new Date(y,m-1,dd); return dt.toLocaleDateString('pl-PL',{weekday:'short'})+' '+dd+'.'+m; };
+const nextDay = d => { const [y,m,dd] = d.split('-').map(Number); const dt = new Date(y,m-1,dd+1); return dt.getFullYear()+'-'+pad(dt.getMonth()+1)+'-'+pad(dt.getDate()); };
+
+function base(){
+  const q = S.q.trim().toLowerCase();
+  return ALL.filter(e => e.day===S.day && S.groups.has(CH[e.cid].group) && (!S.top||e.top) && (!S.hideRep||e.firstAir)
+    && (!q || (e.teams+' '+e.comp+' '+CH[e.cid].name).toLowerCase().includes(q)));
+}
+function render(){
+  const dEl = document.getElementById('dates');
+  dEl.innerHTML = DAYS.map(d=>`<button data-d="${d}" aria-pressed="${d===S.day}">${esc(dayChip(d))}</button>`).join('')
+    + `<input type="date" id="pick" aria-label="Wybierz datę" value="${S.day}">`;
+  const b = base();
+  document.getElementById('tally').innerHTML = SPORTS.map(s=>`<button data-s="${s.k}" aria-pressed="${S.sports.has(s.k)}"><b>${b.filter(e=>e.sport===s.k).length}</b><span><i class="dot" style="background:var(--${s.k})"></i>${s.n}</span></button>`).join('');
+  document.getElementById('groups').innerHTML = GROUPS.map(g=>`<button data-g="${esc(g)}" aria-pressed="${S.groups.has(g)}">${esc(g)}</button>`).join(' ');
+  document.getElementById('fTop').setAttribute('aria-pressed', S.top);
+  document.getElementById('fRep').setAttribute('aria-pressed', S.hideRep);
+  const list = b.filter(e=>S.sports.has(e.sport)).sort((a,c)=>a.sort-c.sort||a.cid.localeCompare(c.cid));
+  const el = document.getElementById('list');
+  if (!D.days[S.day]) { el.innerHTML = `<p class="empty">Brak danych na ${esc(dateLabel(S.day))}. Ta wersja ma program na: ${DAYS.map(d=>esc(dateLabel(d,1))).join(', ')}.</p>`; }
+  else if (!list.length) { el.innerHTML = `<p class="empty">Żaden mecz nie pasuje do filtrów. Spróbuj wyłączyć „Tylko czołowe ligi” albo wyczyścić wyszukiwanie.</p>`; }
+  else {
+    let lastH = '', html = '';
+    for (const e of list){
+      const h = e.night ? 'Noc, '+dateLabel(nextDay(e.day),1) : (e.mn<720?'Rano':e.mn<1080?'Popołudnie':'Wieczór');
+      if (h!==lastH){ html += `<div class="hour">${esc(h)}</div>`; lastH = h; }
+      const sp = SPORTS.find(s=>s.k===e.sport);
+      html += `<div class="row${isMine(e)?' mine':''}"><div class="t">${esc(e.time)}</div><div><div class="m">${esc(e.teams)}</div><div class="c"><i class="dot" style="background:var(--${e.sport})"></i><span>${esc(sp.n)}${e.women?' kobiet':''} · ${esc(e.comp)}${e.stage?', '+esc(e.stage):''}</span>${e.firstAir?'<span class="tag live">Na żywo</span>':'<span class="tag rep">Powtórka</span>'}</div></div><div class="ch">${esc(CH[e.cid].name)}<small>${esc(CH[e.cid].group)}</small></div></div>`;
+    }
+    el.innerHTML = html;
+  }
+  document.getElementById('count').textContent = list.length ? `${list.length} transmisji, w tym ${list.filter(e=>e.firstAir).length} na żywo (szacunkowo)` : '';
+  const cov = D.days[S.day] || {};
+  document.getElementById('cov').innerHTML = D.channels.map(([id,name])=>{ const l = cov[id];
+    const st = !l ? '<span class="no">brak danych</span>' : (l.filter(x=>/mecz|multi|Żużel/.test(x)).length ? l.filter(x=>/mecz|multi|Żużel/.test(x)).length+' pozycji' : 'bez meczów');
+    return `<div>${esc(name)}: ${st}</div>`; }).join('');
+  return list;
+}
+const gcal = e => { const d = e.night ? nextDay(e.day) : e.day; const st = d.replace(/-/g,'')+'T'+e.time.replace(':','')+'00';
+  const [y,m,dd] = d.split('-').map(Number); const [hh,mi] = e.time.split(':').map(Number); const en = new Date(y,m-1,dd,hh+2,mi);
+  const et = en.getFullYear()+pad(en.getMonth()+1)+pad(en.getDate())+'T'+pad(en.getHours())+pad(en.getMinutes())+'00';
+  const sp = SPORTS.find(s=>s.k===e.sport);
+  return 'https://calendar.google.com/calendar/render?action=TEMPLATE&ctz=Europe%2FWarsaw&text='+encodeURIComponent(e.teams+' ('+CH[e.cid].name+')')
+    +'&dates='+st+'/'+et+'&details='+encodeURIComponent(sp.n+' · '+e.comp+'\nKanał: '+CH[e.cid].name+'\nZ wyszukiwarki Mecze w TV');
+};
+function renderFav(){
+  document.getElementById('chips').innerHTML = FAV.map((f,i)=>`<button data-rm="${i}" aria-label="Usuń ${esc(f)}">${esc(f)} <span aria-hidden="true">×</span></button>`).join('');
+  const el = document.getElementById('favlist');
+  if (!FAV.length){ el.innerHTML=''; return; }
+  const n = new Date(), nowM = n.getHours()*60+n.getMinutes(), nowSort = nowM < 360 ? nowM+1440 : nowM;
+  const up = ALL.filter(e => e.day >= todayStr && e.firstAir && isMine(e) && !(e.day===todayStr && e.sort < nowSort-120)).sort((a,b)=>a.day.localeCompare(b.day)||a.sort-b.sort);
+  const seen = new Set(), list = up.filter(e => { const k=e.key+e.day; if (seen.has(k)) return false; seen.add(k); return true; }).slice(0,12);
+  if (!list.length){ el.innerHTML = '<p class="empty" style="padding:8px 0">Brak meczów na żywo Twoich drużyn w najbliższych dniach. Sprawdź pisownię nazwy (np. „Śląsk Wrocław”).</p>'; return; }
+  el.innerHTML = list.map(e => { const sp = SPORTS.find(s=>s.k===e.sport);
+    return `<div class="row"><div class="t">${esc(e.time)}<small>${esc(dayChip(e.night?nextDay(e.day):e.day))}${e.night?', noc':''}</small></div><div><div class="m">${esc(e.teams)}</div><div class="c"><i class="dot" style="background:var(--${e.sport})"></i><span>${esc(sp.n)} · ${esc(e.comp)}</span></div><a class="remind" href="${esc(gcal(e))}" target="_blank" rel="noopener">Przypomnij</a></div><div class="ch">${esc(CH[e.cid].name)}<small>${esc(CH[e.cid].group)}</small></div></div>`; }).join('');
+}
+const TEAMS = [...new Set(ALL.flatMap(e => e.teams.split(' - ')).filter(t => t.length > 2 && !/^Multiliga/.test(t)))].sort((a,b)=>a.localeCompare(b,'pl'));
+document.getElementById('teamlist').innerHTML = TEAMS.map(t=>`<option value="${esc(t)}">`).join('');
+document.getElementById('favform').addEventListener('submit', ev => { ev.preventDefault(); const inp = document.getElementById('favin'); const v = inp.value.trim();
+  if (v && !FAV.some(f=>norm(f)===norm(v))) { FAV.push(v.slice(0,60)); saveFav(); }
+  inp.value=''; renderFav(); current = render(); });
+renderFav();
+let current = render();
+const rerender = () => { save(); current = render(); };
+document.addEventListener('click', ev => {
+  const t = ev.target.closest('button'); if (!t) return;
+  if (t.dataset.rm){ FAV.splice(+t.dataset.rm,1); saveFav(); renderFav(); current = render(); return; }
+  if (t.dataset.d){ S.day = t.dataset.d; }
+  else if (t.dataset.s){ const k=t.dataset.s; if (S.sports.has(k) && S.sports.size>1) S.sports.delete(k); else S.sports.add(k); }
+  else if (t.dataset.g){ const g=t.dataset.g; if (S.groups.has(g) && S.groups.size>1) S.groups.delete(g); else S.groups.add(g); }
+  else if (t.id==='fTop') S.top = !S.top;
+  else if (t.id==='fRep') S.hideRep = !S.hideRep;
+  else if (t.id==='copy'){
+    const txt = `Mecze w TV, ${dateLabel(S.day)}\n` + current.map(e=>`${e.night?'(noc) ':''}${e.time} ${e.teams} (${e.comp}) - ${CH[e.cid].name}${e.firstAir?'':' [powtórka]'}`).join('\n');
+    navigator.clipboard.writeText(txt).then(()=>{t.textContent='Skopiowano';setTimeout(()=>t.textContent='Kopiuj listę jako tekst',1600)}, ()=>{t.textContent='Kopiowanie zablokowane'});
+    return;
+  } else return;
+  rerender();
+});
+document.addEventListener('change', ev => { if (ev.target.id==='pick' && ev.target.value){ S.day = ev.target.value; rerender(); } });
+document.getElementById('q').addEventListener('input', ev => { S.q = ev.target.value; current = render(); });
+document.getElementById('upd').textContent = D.fetched ? 'Ostatnia aktualizacja: ' + new Date(D.fetched).toLocaleString('pl-PL',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}) + '.' : '';
+}
+}
+</script>
+<script>if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');</script>
+</body>
+</html>
