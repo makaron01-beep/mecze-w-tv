@@ -180,6 +180,10 @@ const S = {day: DAYS.includes(todayStr) ? todayStr : DAYS[0], sports: new Set(SP
 try { const sv = JSON.parse(localStorage.getItem('meczeTv')||'{}'); if (sv.groups) S.groups = new Set(sv.groups.filter(g=>GROUPS.includes(g))); if ('top' in sv) S.top = sv.top; if ('hideRep' in sv) S.hideRep = sv.hideRep; } catch(e){}
 let FAV = []; try { FAV = JSON.parse(localStorage.getItem('meczeTvFav')||'[]').filter(x=>typeof x==='string'); } catch(e){}
 const saveFav = () => { try { localStorage.setItem('meczeTvFav', JSON.stringify(FAV)); } catch(e){} };
+// Link z listą drużyn: ?druzyny=Real Madryt,Chelsea dopisuje je do ulubionych tej przeglądarki.
+try { const qs = new URLSearchParams(location.search).get('druzyny');
+  if (qs) { for (const t of qs.split(',').map(x=>x.trim()).filter(Boolean)) if (!FAV.some(f=>f.toLowerCase()===t.toLowerCase())) FAV.push(t.slice(0,60));
+    localStorage.setItem('meczeTvFav', JSON.stringify(FAV)); history.replaceState(null,'',location.pathname); } } catch(e){}
 const norm = s => s.toLowerCase().replace(/ł/g,'l').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();
 const isMine = e => FAV.some(f => norm(e.teams).includes(norm(f)));
 const save = () => { try { localStorage.setItem('meczeTv', JSON.stringify({groups:[...S.groups], top:S.top, hideRep:S.hideRep})); } catch(e){} };

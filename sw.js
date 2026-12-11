@@ -1,5 +1,5 @@
 // Prosty service worker: strona z cache, dane zawsze najpierw z sieci.
-const C='mecze-v2';
+const C='mecze-v3';
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['./','index.html','manifest.json','icon.svg'])));self.skipWaiting();});
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);
