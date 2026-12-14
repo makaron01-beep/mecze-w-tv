@@ -78,6 +78,7 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
 .favlist .row{grid-template-columns:7.5em minmax(0,1fr) auto}
 .favlist .t{font-size:22px}
 .remind{min-height:38px;font-size:14px;margin-top:6px;background:var(--acc);color:#fff}
+.hour.mineh{font-size:20px;color:var(--ink);border-bottom-color:var(--acc);padding-top:22px}
 .row.mine{box-shadow:inset 4px 0 0 var(--acc);padding-left:12px}
 .wk{font:700 19px/1.2 "Barlow Condensed",sans-serif;margin:18px 0 0;padding-bottom:4px;border-bottom:2px solid var(--ink);text-transform:capitalize}
 .wkno{color:var(--mut);margin:8px 0;font-size:15px}
@@ -97,9 +98,9 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
   <div class="tally" id="tally"></div>
 </div></header>
 <nav class="f" aria-label="Filtry"><div class="wrap" id="filters">
+  <button id="fMine" aria-pressed="false">★ Tylko moje drużyny</button>
   <button id="fTop" aria-pressed="true">Tylko czołowe ligi</button>
   <button id="fRep" aria-pressed="false">Tylko na żywo</button>
-  <button id="fMine" aria-pressed="false">★ Tylko moje drużyny</button>
   <span class="sep"></span>
   <span id="groups"></span>
   <input type="search" id="q" list="teamlist" placeholder="Szukaj drużyny lub ligi (cały tydzień)" aria-label="Szukaj drużyny lub ligi w całym tygodniu" autocomplete="off">
@@ -226,8 +227,13 @@ function render(){
   else if (!multi() && !D.days[S.day]) { el.innerHTML = `<p class="empty">Brak danych na ${esc(dateLabel(S.day))}. Ta wersja ma program na: ${DAYS.map(d=>esc(dateLabel(d,1))).join(', ')}.</p>`; }
   else if (!list.length) { el.innerHTML = `<p class="empty">Żaden mecz nie pasuje do filtrów. Spróbuj wyłączyć „Tylko czołowe ligi”${S.mine?', „Tylko moje drużyny”':''} albo wyczyścić wyszukiwanie.</p>`; }
   else {
+    // Mecze moich drużyn na samej górze, pod nimi reszta programu.
+    const mineFirst = FAV.length && !S.mine;
+    const top = mineFirst ? list.filter(isMine) : [], rest = mineFirst ? list.filter(e=>!isMine(e)) : list;
     let lastH = '', html = '';
-    for (const e of list){
+    if (top.length) html += `<div class="hour mineh">★ Moje drużyny (${top.length})</div>`;
+    for (const e of [...top, ...rest]){
+      if (top.length && e === rest[0]){ html += `<div class="hour mineh">Pozostałe transmisje</div>`; lastH = ''; }
       const h = (multi() ? dayChip(e.day)+' · ' : '') + (e.night ? 'Noc, '+dateLabel(nextDay(e.day),1) : (e.mn<720?'Rano':e.mn<1080?'Popołudnie':'Wieczór'));
       if (h!==lastH){ html += `<div class="hour">${esc(h)}</div>`; lastH = h; }
       const sp = SPORTS.find(s=>s.k===e.sport);
