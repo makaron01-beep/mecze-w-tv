@@ -65,8 +65,8 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
 .cov .no{color:var(--acc)}
 .note{color:var(--mut);font-size:15px;max-width:75ch}
 @media(max-width:600px){.row{grid-template-columns:3.6em minmax(0,1fr)}.ch{grid-column:2;justify-self:start;text-align:left}.ch small{display:inline;margin-left:6px}.t{font-size:26px}.sep{display:none}}
-.fav{border-top:1px solid var(--line);margin-top:20px;padding:6px 0 14px}
-.fav summary{min-height:48px}.fav summary h2{display:inline}
+.fav{border-bottom:1px solid var(--line);margin:8px 0 10px;padding:6px 0 14px}
+.fav summary{min-height:48px}.fav summary h2{display:inline;font-size:19px}
 .fav h2{font:700 24px/1.1 "Barlow Condensed",sans-serif;margin:0 0 4px}
 .fav p{margin:0 0 10px;color:var(--mut);font-size:15px;max-width:70ch}
 .favadd{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
@@ -107,17 +107,17 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
 </div></nav>
 <main><div class="wrap">
 
-  <div id="list"></div>
-  <div class="bar"><span id="count"></span><button id="copy">Kopiuj listę jako tekst</button></div>
   <details class="fav" id="favbox">
     <summary><h2 id="favh">Moje drużyny</h2></summary>
-    <p>Dodaj swoje drużyny, a wyróżnię ich mecze na liście dnia i pokażę tu ich transmisje na cały tydzień, dzień po dniu. Przycisk „Przypomnij” dodaje mecz do Twojego Kalendarza Google, który przypomni Ci o nim powiadomieniem na telefonie. Lista drużyn zapisuje się tylko w Twojej przeglądarce.</p>
+    <p>Dodaj swoje drużyny, a ich mecze pokażę na samej górze listy dnia i pokażę tu ich transmisje na cały tydzień, dzień po dniu. Przycisk „Przypomnij” dodaje mecz do Twojego Kalendarza Google, który przypomni Ci o nim powiadomieniem na telefonie. Lista drużyn zapisuje się tylko w Twojej przeglądarce.</p>
     <form class="favadd" id="favform"><input id="favin" list="teamlist" placeholder="np. Legia, Real Madryt, Sparta Wrocław" aria-label="Nazwa drużyny" autocomplete="off"><button type="submit">Dodaj</button></form>
     <datalist id="teamlist"></datalist>
     <div class="chips" id="chips"></div>
     <div class="favtools" id="favtools" hidden><b>Twój tydzień</b><button id="fFavRep" aria-pressed="false">Pokaż też powtórki</button></div>
     <div class="favlist" id="favlist"></div>
   </details>
+  <div id="list"></div>
+  <div class="bar"><span id="count"></span><button id="copy">Kopiuj listę jako tekst</button></div>
   <details>
     <summary>Źródło danych i pokrycie kanałów</summary>
     <p class="note"><span id="upd"></span> Dane: program TV z filmweb.pl/program-tv, odświeżany codziennie rano na kolejne 7 dni. Program TV nie mówi wprost, co jest na żywo. Etykieta „Na żywo” to szacunek: pierwsze pokazanie meczu w zebranych danych, nie wcześniej niż o 11:00 (w nocy tylko NBA). Mecz rozegrany dzień wcześniej i pokazany po raz pierwszy po południu też ją dostanie, więc traktuj ją jako wskazówkę. Godziny po północy należą do nocy po wybranym dniu.</p>
@@ -223,7 +223,7 @@ function render(){
   document.getElementById('fMine').setAttribute('aria-pressed', S.mine);
   const list = b.filter(e=>S.sports.has(e.sport)).sort((a,c)=>a.day.localeCompare(c.day)||a.sort-c.sort||a.cid.localeCompare(c.cid));
   const el = document.getElementById('list');
-  if (S.mine && !FAV.length) { el.innerHTML = `<p class="empty">Nie masz jeszcze swoich drużyn. Dodaj je w panelu „Moje drużyny” pod listą.</p>`; }
+  if (S.mine && !FAV.length) { el.innerHTML = `<p class="empty">Nie masz jeszcze swoich drużyn. Dodaj je w panelu „Moje drużyny” powyżej.</p>`; }
   else if (!multi() && !D.days[S.day]) { el.innerHTML = `<p class="empty">Brak danych na ${esc(dateLabel(S.day))}. Ta wersja ma program na: ${DAYS.map(d=>esc(dateLabel(d,1))).join(', ')}.</p>`; }
   else if (!list.length) { el.innerHTML = `<p class="empty">Żaden mecz nie pasuje do filtrów. Spróbuj wyłączyć „Tylko czołowe ligi”${S.mine?', „Tylko moje drużyny”':''} albo wyczyścić wyszukiwanie.</p>`; }
   else {
@@ -257,7 +257,7 @@ const gcal = e => { const d = e.night ? nextDay(e.day) : e.day; const st = d.rep
 };
 function renderFav(){
   const box = document.getElementById('favbox'); if (!FAV.length) box.open = true;
-  document.getElementById('favh').textContent = FAV.length ? `Moje drużyny (${FAV.length})` : 'Moje drużyny';
+  document.getElementById('favh').textContent = FAV.length ? `Edytuj drużyny i zobacz ich tydzień (${FAV.length})` : 'Moje drużyny: dodaj swoje drużyny';
   document.getElementById('chips').innerHTML = FAV.map((f,i)=>`<button data-rm="${i}" aria-label="Usuń ${esc(f)}">${esc(f)} <span aria-hidden="true">×</span></button>`).join('');
   const el = document.getElementById('favlist');
   if (!FAV.length){ el.innerHTML=''; document.getElementById('favtools').hidden = true; return; }
