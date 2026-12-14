@@ -79,6 +79,13 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
 .favlist .t{font-size:22px}
 .remind{min-height:38px;font-size:14px;margin-top:6px;background:var(--acc);color:#fff}
 .row.mine{box-shadow:inset 4px 0 0 var(--acc);padding-left:12px}
+.wk{font:700 19px/1.2 "Barlow Condensed",sans-serif;margin:18px 0 0;padding-bottom:4px;border-bottom:2px solid var(--ink);text-transform:capitalize}
+.wkno{color:var(--mut);margin:8px 0;font-size:15px}
+.favtools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 6px}
+.favtools button{font:500 15px Barlow,sans-serif;min-height:40px;padding:6px 12px;border-radius:10px;border:1px solid var(--line);background:var(--chip);color:var(--ink);cursor:pointer}
+.favtools button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.hint{color:var(--mut);font-size:15px;padding:10px 0 0}
+.hint button{all:unset;cursor:pointer;color:var(--ink);text-decoration:underline;font-weight:600}
 @media(max-width:600px){.favlist .row{grid-template-columns:5.6em minmax(0,1fr)}}
 </style>
 </head>
@@ -92,9 +99,10 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
 <nav class="f" aria-label="Filtry"><div class="wrap" id="filters">
   <button id="fTop" aria-pressed="true">Tylko czołowe ligi</button>
   <button id="fRep" aria-pressed="false">Tylko na żywo</button>
+  <button id="fMine" aria-pressed="false">★ Tylko moje drużyny</button>
   <span class="sep"></span>
   <span id="groups"></span>
-  <input type="search" id="q" placeholder="Szukaj drużyny lub ligi" aria-label="Szukaj">
+  <input type="search" id="q" list="teamlist" placeholder="Szukaj drużyny lub ligi (cały tydzień)" aria-label="Szukaj drużyny lub ligi w całym tygodniu" autocomplete="off">
 </div></nav>
 <main><div class="wrap">
 
@@ -102,10 +110,11 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
   <div class="bar"><span id="count"></span><button id="copy">Kopiuj listę jako tekst</button></div>
   <details class="fav" id="favbox">
     <summary><h2 id="favh">Moje drużyny</h2></summary>
-    <p>Dodaj swoje drużyny, a wyróżnię ich mecze na liście dnia i pokażę tu najbliższe transmisje na żywo. Przycisk „Przypomnij” dodaje mecz do Twojego Kalendarza Google, który przypomni Ci o nim powiadomieniem na telefonie. Lista drużyn zapisuje się tylko w Twojej przeglądarce.</p>
+    <p>Dodaj swoje drużyny, a wyróżnię ich mecze na liście dnia i pokażę tu ich transmisje na cały tydzień, dzień po dniu. Przycisk „Przypomnij” dodaje mecz do Twojego Kalendarza Google, który przypomni Ci o nim powiadomieniem na telefonie. Lista drużyn zapisuje się tylko w Twojej przeglądarce.</p>
     <form class="favadd" id="favform"><input id="favin" list="teamlist" placeholder="np. Legia, Real Madryt, Sparta Wrocław" aria-label="Nazwa drużyny" autocomplete="off"><button type="submit">Dodaj</button></form>
     <datalist id="teamlist"></datalist>
     <div class="chips" id="chips"></div>
+    <div class="favtools" id="favtools" hidden><b>Twój tydzień</b><button id="fFavRep" aria-pressed="false">Pokaż też powtórki</button></div>
     <div class="favlist" id="favlist"></div>
   </details>
   <details>
@@ -176,8 +185,8 @@ ALL.forEach(e => { const f = first[e.key]; e.firstAir = liveOk(f) && f.day === e
 const pad = n => String(n).padStart(2,'0');
 const now = new Date(); now.setHours(now.getHours()-6);
 const todayStr = now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate());
-const S = {day: DAYS.includes(todayStr) ? todayStr : DAYS[0], sports: new Set(SPORTS.map(s=>s.k)), groups: new Set(GROUPS), top:true, hideRep:false, q:''};
-try { const sv = JSON.parse(localStorage.getItem('meczeTv')||'{}'); if (sv.groups) S.groups = new Set(sv.groups.filter(g=>GROUPS.includes(g))); if ('top' in sv) S.top = sv.top; if ('hideRep' in sv) S.hideRep = sv.hideRep; } catch(e){}
+const S = {day: DAYS.includes(todayStr) ? todayStr : DAYS[0], sports: new Set(SPORTS.map(s=>s.k)), groups: new Set(GROUPS), top:true, hideRep:false, mine:false, favRep:false, q:''};
+try { const sv = JSON.parse(localStorage.getItem('meczeTv')||'{}'); if (sv.groups) S.groups = new Set(sv.groups.filter(g=>GROUPS.includes(g))); if ('top' in sv) S.top = sv.top; if ('hideRep' in sv) S.hideRep = sv.hideRep; if ('mine' in sv) S.mine = sv.mine; } catch(e){}
 let FAV = []; try { FAV = JSON.parse(localStorage.getItem('meczeTvFav')||'[]').filter(x=>typeof x==='string'); } catch(e){}
 const saveFav = () => { try { localStorage.setItem('meczeTvFav', JSON.stringify(FAV)); } catch(e){} };
 // Link z listą drużyn: ?druzyny=Real Madryt,Chelsea dopisuje je do ulubionych tej przeglądarki.
@@ -186,42 +195,47 @@ try { const qs = new URLSearchParams(location.search).get('druzyny');
     localStorage.setItem('meczeTvFav', JSON.stringify(FAV)); history.replaceState(null,'',location.pathname); } } catch(e){}
 const norm = s => s.toLowerCase().replace(/ł/g,'l').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();
 const isMine = e => FAV.some(f => norm(e.teams).includes(norm(f)));
-const save = () => { try { localStorage.setItem('meczeTv', JSON.stringify({groups:[...S.groups], top:S.top, hideRep:S.hideRep})); } catch(e){} };
+const save = () => { try { localStorage.setItem('meczeTv', JSON.stringify({groups:[...S.groups], top:S.top, hideRep:S.hideRep, mine:S.mine})); } catch(e){} };
 
 const dateLabel = (d, short) => { const [y,m,dd] = d.split('-').map(Number); const dt = new Date(y,m-1,dd);
   return short ? dt.toLocaleDateString('pl-PL',{day:'numeric',month:'numeric'}) : dt.toLocaleDateString('pl-PL',{weekday:'long',day:'numeric',month:'long'}); };
 const dayChip = d => { const [y,m,dd] = d.split('-').map(Number); const dt = new Date(y,m-1,dd); return dt.toLocaleDateString('pl-PL',{weekday:'short'})+' '+dd+'.'+m; };
 const nextDay = d => { const [y,m,dd] = d.split('-').map(Number); const dt = new Date(y,m-1,dd+1); return dt.getFullYear()+'-'+pad(dt.getMonth()+1)+'-'+pad(dt.getDate()); };
 
+// Wyszukiwanie obejmuje cały tydzień (od dziś), bez względu na wielkość liter i polskie znaki.
+const WEEK = DAYS.filter(d => d >= todayStr).length ? DAYS.filter(d => d >= todayStr) : DAYS;
+const multi = () => !!norm(S.q);
 function base(){
-  const q = S.q.trim().toLowerCase();
-  return ALL.filter(e => e.day===S.day && S.groups.has(CH[e.cid].group) && (!S.top||e.top) && (!S.hideRep||e.firstAir)
-    && (!q || (e.teams+' '+e.comp+' '+CH[e.cid].name).toLowerCase().includes(q)));
+  const q = norm(S.q);
+  return ALL.filter(e => (q ? WEEK.includes(e.day) : e.day===S.day) && S.groups.has(CH[e.cid].group) && (!S.top||e.top) && (!S.hideRep||e.firstAir)
+    && (!S.mine || isMine(e)) && (!q || norm(e.teams+' '+e.comp+' '+CH[e.cid].name).includes(q)));
 }
 function render(){
   const dEl = document.getElementById('dates');
-  dEl.innerHTML = DAYS.map(d=>`<button data-d="${d}" aria-pressed="${d===S.day}">${esc(dayChip(d))}</button>`).join('')
+  dEl.innerHTML = DAYS.map(d=>`<button data-d="${d}" aria-pressed="${!multi()&&d===S.day}">${esc(dayChip(d))}</button>`).join('')
     + `<input type="date" id="pick" aria-label="Wybierz datę" value="${S.day}">`;
   const b = base();
   document.getElementById('tally').innerHTML = SPORTS.map(s=>`<button data-s="${s.k}" aria-pressed="${S.sports.has(s.k)}"><b>${b.filter(e=>e.sport===s.k).length}</b><span><i class="dot" style="background:var(--${s.k})"></i>${s.n}</span></button>`).join('');
   document.getElementById('groups').innerHTML = GROUPS.map(g=>`<button data-g="${esc(g)}" aria-pressed="${S.groups.has(g)}">${esc(g)}</button>`).join(' ');
   document.getElementById('fTop').setAttribute('aria-pressed', S.top);
   document.getElementById('fRep').setAttribute('aria-pressed', S.hideRep);
-  const list = b.filter(e=>S.sports.has(e.sport)).sort((a,c)=>a.sort-c.sort||a.cid.localeCompare(c.cid));
+  document.getElementById('fMine').setAttribute('aria-pressed', S.mine);
+  const list = b.filter(e=>S.sports.has(e.sport)).sort((a,c)=>a.day.localeCompare(c.day)||a.sort-c.sort||a.cid.localeCompare(c.cid));
   const el = document.getElementById('list');
-  if (!D.days[S.day]) { el.innerHTML = `<p class="empty">Brak danych na ${esc(dateLabel(S.day))}. Ta wersja ma program na: ${DAYS.map(d=>esc(dateLabel(d,1))).join(', ')}.</p>`; }
-  else if (!list.length) { el.innerHTML = `<p class="empty">Żaden mecz nie pasuje do filtrów. Spróbuj wyłączyć „Tylko czołowe ligi” albo wyczyścić wyszukiwanie.</p>`; }
+  if (S.mine && !FAV.length) { el.innerHTML = `<p class="empty">Nie masz jeszcze swoich drużyn. Dodaj je w panelu „Moje drużyny” pod listą.</p>`; }
+  else if (!multi() && !D.days[S.day]) { el.innerHTML = `<p class="empty">Brak danych na ${esc(dateLabel(S.day))}. Ta wersja ma program na: ${DAYS.map(d=>esc(dateLabel(d,1))).join(', ')}.</p>`; }
+  else if (!list.length) { el.innerHTML = `<p class="empty">Żaden mecz nie pasuje do filtrów. Spróbuj wyłączyć „Tylko czołowe ligi”${S.mine?', „Tylko moje drużyny”':''} albo wyczyścić wyszukiwanie.</p>`; }
   else {
     let lastH = '', html = '';
     for (const e of list){
-      const h = e.night ? 'Noc, '+dateLabel(nextDay(e.day),1) : (e.mn<720?'Rano':e.mn<1080?'Popołudnie':'Wieczór');
+      const h = (multi() ? dayChip(e.day)+' · ' : '') + (e.night ? 'Noc, '+dateLabel(nextDay(e.day),1) : (e.mn<720?'Rano':e.mn<1080?'Popołudnie':'Wieczór'));
       if (h!==lastH){ html += `<div class="hour">${esc(h)}</div>`; lastH = h; }
       const sp = SPORTS.find(s=>s.k===e.sport);
       html += `<div class="row${isMine(e)?' mine':''}"><div class="t">${esc(e.time)}</div><div><div class="m">${esc(e.teams)}</div><div class="c"><i class="dot" style="background:var(--${e.sport})"></i><span>${esc(sp.n)}${e.women?' kobiet':''} · ${esc(e.comp)}${e.stage?', '+esc(e.stage):''}</span>${e.firstAir?'<span class="tag live">Na żywo</span>':'<span class="tag rep">Powtórka</span>'}${isMine(e)?'<span class="tag live" style="background:var(--ink);color:var(--bg)">★ Moja drużyna</span>':''}</div>${isMine(e)&&e.firstAir?`<a class="remind" href="${esc(gcal(e))}" target="_blank" rel="noopener">Przypomnij</a>`:''}</div><div class="ch">${esc(CH[e.cid].name)}<small>${esc(CH[e.cid].group)}</small></div></div>`;
     }
     el.innerHTML = html;
   }
-  document.getElementById('count').textContent = list.length ? `${list.length} transmisji, w tym ${list.filter(e=>e.firstAir).length} na żywo (szacunkowo)` : '';
+  document.getElementById('count').textContent = list.length ? `${list.length} transmisji${multi()?' w całym tygodniu':''}, w tym ${list.filter(e=>e.firstAir).length} na żywo (szacunkowo)` : '';
   const cov = D.days[S.day] || {};
   document.getElementById('cov').innerHTML = D.channels.map(([id,name])=>{ const l = cov[id];
     const st = !l ? '<span class="no">brak danych</span>' : (l.filter(x=>/mecz|multi|Żużel/.test(x)).length ? l.filter(x=>/mecz|multi|Żużel/.test(x)).length+' pozycji' : 'bez meczów');
@@ -240,13 +254,17 @@ function renderFav(){
   document.getElementById('favh').textContent = FAV.length ? `Moje drużyny (${FAV.length})` : 'Moje drużyny';
   document.getElementById('chips').innerHTML = FAV.map((f,i)=>`<button data-rm="${i}" aria-label="Usuń ${esc(f)}">${esc(f)} <span aria-hidden="true">×</span></button>`).join('');
   const el = document.getElementById('favlist');
-  if (!FAV.length){ el.innerHTML=''; return; }
+  if (!FAV.length){ el.innerHTML=''; document.getElementById('favtools').hidden = true; return; }
+  document.getElementById('favtools').hidden = false;
+  document.getElementById('fFavRep').setAttribute('aria-pressed', S.favRep);
   const n = new Date(), nowM = n.getHours()*60+n.getMinutes(), nowSort = nowM < 360 ? nowM+1440 : nowM;
-  const up = ALL.filter(e => e.day >= todayStr && e.firstAir && isMine(e) && !(e.day===todayStr && e.sort < nowSort-120)).sort((a,b)=>a.day.localeCompare(b.day)||a.sort-b.sort);
-  const seen = new Set(), list = up.filter(e => { const k=e.key+e.day; if (seen.has(k)) return false; seen.add(k); return true; }).slice(0,12);
-  if (!list.length){ el.innerHTML = '<p class="empty" style="padding:8px 0">Brak meczów na żywo Twoich drużyn w najbliższych dniach. Sprawdź pisownię nazwy (np. „Śląsk Wrocław”).</p>'; return; }
-  el.innerHTML = list.map(e => { const sp = SPORTS.find(s=>s.k===e.sport);
-    return `<div class="row"><div class="t">${esc(e.time)}<small>${esc(dayChip(e.night?nextDay(e.day):e.day))}${e.night?', noc':''}</small></div><div><div class="m">${esc(e.teams)}</div><div class="c"><i class="dot" style="background:var(--${e.sport})"></i><span>${esc(sp.n)} · ${esc(e.comp)}</span></div><a class="remind" href="${esc(gcal(e))}" target="_blank" rel="noopener">Przypomnij</a></div><div class="ch">${esc(CH[e.cid].name)}<small>${esc(CH[e.cid].group)}</small></div></div>`; }).join('');
+  const up = ALL.filter(e => WEEK.includes(e.day) && (S.favRep || e.firstAir) && isMine(e) && !(e.day===todayStr && e.sort < nowSort-120)).sort((a,b)=>a.day.localeCompare(b.day)||a.sort-b.sort);
+  const seen = new Set(), list = up.filter(e => { const k=e.key+e.day+(S.favRep?e.cid+e.time:''); if (seen.has(k)) return false; seen.add(k); return true; });
+  const row = e => { const sp = SPORTS.find(s=>s.k===e.sport);
+    return `<div class="row"><div class="t">${esc(e.time)}${e.night?'<small>noc</small>':''}</div><div><div class="m">${esc(e.teams)}</div><div class="c"><i class="dot" style="background:var(--${e.sport})"></i><span>${esc(sp.n)} · ${esc(e.comp)}</span>${e.firstAir?'<span class="tag live">Na żywo</span>':'<span class="tag rep">Powtórka</span>'}</div>${e.firstAir?`<a class="remind" href="${esc(gcal(e))}" target="_blank" rel="noopener">Przypomnij</a>`:''}</div><div class="ch">${esc(CH[e.cid].name)}<small>${esc(CH[e.cid].group)}</small></div></div>`; };
+  el.innerHTML = (list.length ? '' : '<p class="empty" style="padding:8px 0">Brak meczów Twoich drużyn w tym tygodniu. Sprawdź pisownię nazwy (np. „Śląsk Wrocław”).</p>')
+    + (list.length ? WEEK.map(d => { const it = list.filter(e => e.day===d);
+      return `<h3 class="wk">${esc(dateLabel(d))}</h3>` + (it.length ? it.map(row).join('') : `<p class="wkno">Brak ${S.favRep?'transmisji':'transmisji na żywo'}</p>`); }).join('') : '');
 }
 const TEAMS = [...new Set(ALL.flatMap(e => e.teams.split(' - ')).filter(t => t.length > 2 && !/^Multiliga/.test(t)))].sort((a,b)=>a.localeCompare(b,'pl'));
 document.getElementById('teamlist').innerHTML = TEAMS.map(t=>`<option value="${esc(t)}">`).join('');
@@ -259,13 +277,15 @@ const rerender = () => { save(); current = render(); };
 document.addEventListener('click', ev => {
   const t = ev.target.closest('button'); if (!t) return;
   if (t.dataset.rm){ FAV.splice(+t.dataset.rm,1); saveFav(); renderFav(); current = render(); return; }
-  if (t.dataset.d){ S.day = t.dataset.d; }
+  if (t.dataset.d){ S.day = t.dataset.d; S.q=''; document.getElementById('q').value=''; }
   else if (t.dataset.s){ const k=t.dataset.s; if (S.sports.has(k) && S.sports.size>1) S.sports.delete(k); else S.sports.add(k); }
   else if (t.dataset.g){ const g=t.dataset.g; if (S.groups.has(g) && S.groups.size>1) S.groups.delete(g); else S.groups.add(g); }
   else if (t.id==='fTop') S.top = !S.top;
   else if (t.id==='fRep') S.hideRep = !S.hideRep;
+  else if (t.id==='fMine'){ S.mine = !S.mine; if (S.mine && !FAV.length){ const fb=document.getElementById('favbox'); fb.open=true; fb.scrollIntoView({behavior:'smooth'}); setTimeout(()=>document.getElementById('favin').focus(),400); } }
+  else if (t.id==='fFavRep'){ S.favRep = !S.favRep; renderFav(); return; }
   else if (t.id==='copy'){
-    const txt = `Mecze w TV, ${dateLabel(S.day)}\n` + current.map(e=>`${e.night?'(noc) ':''}${e.time} ${e.teams} (${e.comp}) - ${CH[e.cid].name}${e.firstAir?'':' [powtórka]'}`).join('\n');
+    const txt = `Mecze w TV, ${multi()?'szukane: '+S.q.trim():dateLabel(S.day)}\n` + current.map(e=>`${multi()?dayChip(e.day)+' ':''}${e.night?'(noc) ':''}${e.time} ${e.teams} (${e.comp}) - ${CH[e.cid].name}${e.firstAir?'':' [powtórka]'}`).join('\n');
     navigator.clipboard.writeText(txt).then(()=>{t.textContent='Skopiowano';setTimeout(()=>t.textContent='Kopiuj listę jako tekst',1600)}, ()=>{t.textContent='Kopiowanie zablokowane'});
     return;
   } else return;
